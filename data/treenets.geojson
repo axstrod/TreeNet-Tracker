@@ -1,0 +1,3094 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "REF",
+    "name": "San Jose City Hall (200 E Santa Clara St)",
+    "kind": "reference"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.8853,
+     37.3377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "30-mile search boundary",
+    "kind": "boundary"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -121.8853,
+       37.77141
+      ],
+      [
+       -121.85853,
+       37.77089
+      ],
+      [
+       -121.83183,
+       37.76932
+      ],
+      [
+       -121.80526,
+       37.76671
+      ],
+      [
+       -121.77888,
+       37.76307
+      ],
+      [
+       -121.75276,
+       37.75841
+      ],
+      [
+       -121.72695,
+       37.75273
+      ],
+      [
+       -121.70153,
+       37.74605
+      ],
+      [
+       -121.67655,
+       37.73839
+      ],
+      [
+       -121.65207,
+       37.72977
+      ],
+      [
+       -121.62816,
+       37.7202
+      ],
+      [
+       -121.60486,
+       37.7097
+      ],
+      [
+       -121.58224,
+       37.69831
+      ],
+      [
+       -121.56035,
+       37.68606
+      ],
+      [
+       -121.53924,
+       37.67296
+      ],
+      [
+       -121.51897,
+       37.65906
+      ],
+      [
+       -121.49958,
+       37.64438
+      ],
+      [
+       -121.48112,
+       37.62896
+      ],
+      [
+       -121.46363,
+       37.61284
+      ],
+      [
+       -121.44716,
+       37.59606
+      ],
+      [
+       -121.43174,
+       37.57865
+      ],
+      [
+       -121.41742,
+       37.56067
+      ],
+      [
+       -121.40422,
+       37.54215
+      ],
+      [
+       -121.39218,
+       37.52313
+      ],
+      [
+       -121.38133,
+       37.50367
+      ],
+      [
+       -121.37169,
+       37.48381
+      ],
+      [
+       -121.3633,
+       37.4636
+      ],
+      [
+       -121.35615,
+       37.44308
+      ],
+      [
+       -121.35029,
+       37.42231
+      ],
+      [
+       -121.34571,
+       37.40134
+      ],
+      [
+       -121.34243,
+       37.38021
+      ],
+      [
+       -121.34046,
+       37.35898
+      ],
+      [
+       -121.33981,
+       37.3377
+      ],
+      [
+       -121.34046,
+       37.31642
+      ],
+      [
+       -121.34243,
+       37.29519
+      ],
+      [
+       -121.34571,
+       37.27406
+      ],
+      [
+       -121.35029,
+       37.25309
+      ],
+      [
+       -121.35615,
+       37.23232
+      ],
+      [
+       -121.3633,
+       37.2118
+      ],
+      [
+       -121.37169,
+       37.19159
+      ],
+      [
+       -121.38133,
+       37.17173
+      ],
+      [
+       -121.39218,
+       37.15227
+      ],
+      [
+       -121.40422,
+       37.13325
+      ],
+      [
+       -121.41742,
+       37.11473
+      ],
+      [
+       -121.43174,
+       37.09675
+      ],
+      [
+       -121.44716,
+       37.07934
+      ],
+      [
+       -121.46363,
+       37.06256
+      ],
+      [
+       -121.48112,
+       37.04644
+      ],
+      [
+       -121.49958,
+       37.03102
+      ],
+      [
+       -121.51897,
+       37.01634
+      ],
+      [
+       -121.53924,
+       37.00244
+      ],
+      [
+       -121.56035,
+       36.98934
+      ],
+      [
+       -121.58224,
+       36.97709
+      ],
+      [
+       -121.60486,
+       36.9657
+      ],
+      [
+       -121.62816,
+       36.9552
+      ],
+      [
+       -121.65207,
+       36.94563
+      ],
+      [
+       -121.67655,
+       36.93701
+      ],
+      [
+       -121.70153,
+       36.92935
+      ],
+      [
+       -121.72695,
+       36.92267
+      ],
+      [
+       -121.75276,
+       36.91699
+      ],
+      [
+       -121.77888,
+       36.91233
+      ],
+      [
+       -121.80526,
+       36.90869
+      ],
+      [
+       -121.83183,
+       36.90608
+      ],
+      [
+       -121.85853,
+       36.90451
+      ],
+      [
+       -121.8853,
+       36.90399
+      ],
+      [
+       -121.91207,
+       36.90451
+      ],
+      [
+       -121.93877,
+       36.90608
+      ],
+      [
+       -121.96534,
+       36.90869
+      ],
+      [
+       -121.99172,
+       36.91233
+      ],
+      [
+       -122.01784,
+       36.91699
+      ],
+      [
+       -122.04365,
+       36.92267
+      ],
+      [
+       -122.06907,
+       36.92935
+      ],
+      [
+       -122.09405,
+       36.93701
+      ],
+      [
+       -122.11853,
+       36.94563
+      ],
+      [
+       -122.14244,
+       36.9552
+      ],
+      [
+       -122.16574,
+       36.9657
+      ],
+      [
+       -122.18836,
+       36.97709
+      ],
+      [
+       -122.21025,
+       36.98934
+      ],
+      [
+       -122.23136,
+       37.00244
+      ],
+      [
+       -122.25163,
+       37.01634
+      ],
+      [
+       -122.27102,
+       37.03102
+      ],
+      [
+       -122.28948,
+       37.04644
+      ],
+      [
+       -122.30697,
+       37.06256
+      ],
+      [
+       -122.32344,
+       37.07934
+      ],
+      [
+       -122.33886,
+       37.09675
+      ],
+      [
+       -122.35318,
+       37.11473
+      ],
+      [
+       -122.36638,
+       37.13325
+      ],
+      [
+       -122.37842,
+       37.15227
+      ],
+      [
+       -122.38927,
+       37.17173
+      ],
+      [
+       -122.39891,
+       37.19159
+      ],
+      [
+       -122.4073,
+       37.2118
+      ],
+      [
+       -122.41445,
+       37.23232
+      ],
+      [
+       -122.42031,
+       37.25309
+      ],
+      [
+       -122.42489,
+       37.27406
+      ],
+      [
+       -122.42817,
+       37.29519
+      ],
+      [
+       -122.43014,
+       37.31642
+      ],
+      [
+       -122.43079,
+       37.3377
+      ],
+      [
+       -122.43014,
+       37.35898
+      ],
+      [
+       -122.42817,
+       37.38021
+      ],
+      [
+       -122.42489,
+       37.40134
+      ],
+      [
+       -122.42031,
+       37.42231
+      ],
+      [
+       -122.41445,
+       37.44308
+      ],
+      [
+       -122.4073,
+       37.4636
+      ],
+      [
+       -122.39891,
+       37.48381
+      ],
+      [
+       -122.38927,
+       37.50367
+      ],
+      [
+       -122.37842,
+       37.52313
+      ],
+      [
+       -122.36638,
+       37.54215
+      ],
+      [
+       -122.35318,
+       37.56067
+      ],
+      [
+       -122.33886,
+       37.57865
+      ],
+      [
+       -122.32344,
+       37.59606
+      ],
+      [
+       -122.30697,
+       37.61284
+      ],
+      [
+       -122.28948,
+       37.62896
+      ],
+      [
+       -122.27102,
+       37.64438
+      ],
+      [
+       -122.25163,
+       37.65906
+      ],
+      [
+       -122.23136,
+       37.67296
+      ],
+      [
+       -122.21025,
+       37.68606
+      ],
+      [
+       -122.18836,
+       37.69831
+      ],
+      [
+       -122.16574,
+       37.7097
+      ],
+      [
+       -122.14244,
+       37.7202
+      ],
+      [
+       -122.11853,
+       37.72977
+      ],
+      [
+       -122.09405,
+       37.73839
+      ],
+      [
+       -122.06907,
+       37.74605
+      ],
+      [
+       -122.04365,
+       37.75273
+      ],
+      [
+       -122.01784,
+       37.75841
+      ],
+      [
+       -121.99172,
+       37.76307
+      ],
+      [
+       -121.96534,
+       37.76671
+      ],
+      [
+       -121.93877,
+       37.76932
+      ],
+      [
+       -121.91207,
+       37.77089
+      ],
+      [
+       -121.8853,
+       37.77141
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-001",
+    "name": "UCSC campus forest tree nets (Weavers of Santa Cruz / @ucsc.nets)",
+    "category": 2,
+    "categoryName": "Strong evidence",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 2.5,
+    "locationConfidence": "low",
+    "reasoning": "Guild site says nets are woven in the forest around UCSC; r/UCSC reply (2026) says there is at least one net within 10-20 min walk of each college; a Google-indexed summary also cites Porter Meadow. Centre is the wooded upper campus between Porter/Kresge and Colleges 9/10; radius covers a 10-20 min walk from the colleges. The guild deliberately does not publish locations.",
+    "distanceMi": 25.2,
+    "inRadius": true,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "unknown (likely forest canopy)",
+    "access": "unpermitted / guild-controlled",
+    "sources": "https://www.ucsctree.net | https://www.ucsctree.net/contact | https://www.tiktok.com/@millsvining/video/7662516392750566687 | https://www.instagram.com/ucsc.nets/ | https://www.google.com/search?q=site:reddit.com+UCSC+%22tree+nets%22",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.062,
+       37.02296
+      ],
+      [
+       -122.05924,
+       37.02285
+      ],
+      [
+       -122.05651,
+       37.02253
+      ],
+      [
+       -122.05384,
+       37.02199
+      ],
+      [
+       -122.05124,
+       37.02125
+      ],
+      [
+       -122.04874,
+       37.02031
+      ],
+      [
+       -122.04638,
+       37.01917
+      ],
+      [
+       -122.04416,
+       37.01786
+      ],
+      [
+       -122.04212,
+       37.01638
+      ],
+      [
+       -122.04026,
+       37.01475
+      ],
+      [
+       -122.03862,
+       37.01298
+      ],
+      [
+       -122.0372,
+       37.01109
+      ],
+      [
+       -122.03602,
+       37.00909
+      ],
+      [
+       -122.03509,
+       37.00702
+      ],
+      [
+       -122.03442,
+       37.00488
+      ],
+      [
+       -122.03402,
+       37.0027
+      ],
+      [
+       -122.03388,
+       37.0005
+      ],
+      [
+       -122.03402,
+       36.9983
+      ],
+      [
+       -122.03442,
+       36.99612
+      ],
+      [
+       -122.03509,
+       36.99398
+      ],
+      [
+       -122.03602,
+       36.99191
+      ],
+      [
+       -122.0372,
+       36.98991
+      ],
+      [
+       -122.03862,
+       36.98802
+      ],
+      [
+       -122.04026,
+       36.98625
+      ],
+      [
+       -122.04212,
+       36.98462
+      ],
+      [
+       -122.04416,
+       36.98314
+      ],
+      [
+       -122.04638,
+       36.98183
+      ],
+      [
+       -122.04874,
+       36.98069
+      ],
+      [
+       -122.05124,
+       36.97975
+      ],
+      [
+       -122.05384,
+       36.97901
+      ],
+      [
+       -122.05651,
+       36.97847
+      ],
+      [
+       -122.05924,
+       36.97815
+      ],
+      [
+       -122.062,
+       36.97804
+      ],
+      [
+       -122.06476,
+       36.97815
+      ],
+      [
+       -122.06749,
+       36.97847
+      ],
+      [
+       -122.07016,
+       36.97901
+      ],
+      [
+       -122.07276,
+       36.97975
+      ],
+      [
+       -122.07526,
+       36.98069
+      ],
+      [
+       -122.07762,
+       36.98183
+      ],
+      [
+       -122.07984,
+       36.98314
+      ],
+      [
+       -122.08188,
+       36.98462
+      ],
+      [
+       -122.08374,
+       36.98625
+      ],
+      [
+       -122.08538,
+       36.98802
+      ],
+      [
+       -122.0868,
+       36.98991
+      ],
+      [
+       -122.08798,
+       36.99191
+      ],
+      [
+       -122.08891,
+       36.99398
+      ],
+      [
+       -122.08958,
+       36.99612
+      ],
+      [
+       -122.08998,
+       36.9983
+      ],
+      [
+       -122.09012,
+       37.0005
+      ],
+      [
+       -122.08998,
+       37.0027
+      ],
+      [
+       -122.08958,
+       37.00488
+      ],
+      [
+       -122.08891,
+       37.00702
+      ],
+      [
+       -122.08798,
+       37.00909
+      ],
+      [
+       -122.0868,
+       37.01109
+      ],
+      [
+       -122.08538,
+       37.01298
+      ],
+      [
+       -122.08374,
+       37.01475
+      ],
+      [
+       -122.08188,
+       37.01638
+      ],
+      [
+       -122.07984,
+       37.01786
+      ],
+      [
+       -122.07762,
+       37.01917
+      ],
+      [
+       -122.07526,
+       37.02031
+      ],
+      [
+       -122.07276,
+       37.02125
+      ],
+      [
+       -122.07016,
+       37.02199
+      ],
+      [
+       -122.06749,
+       37.02253
+      ],
+      [
+       -122.06476,
+       37.02285
+      ],
+      [
+       -122.062,
+       37.02296
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-001",
+    "name": "UCSC campus forest tree nets (Weavers of Santa Cruz / @ucsc.nets)",
+    "category": 2,
+    "categoryName": "Strong evidence",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 2.5,
+    "locationConfidence": "low",
+    "reasoning": "Guild site says nets are woven in the forest around UCSC; r/UCSC reply (2026) says there is at least one net within 10-20 min walk of each college; a Google-indexed summary also cites Porter Meadow. Centre is the wooded upper campus between Porter/Kresge and Colleges 9/10; radius covers a 10-20 min walk from the colleges. The guild deliberately does not publish locations.",
+    "distanceMi": 25.2,
+    "inRadius": true,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "unknown (likely forest canopy)",
+    "access": "unpermitted / guild-controlled",
+    "sources": "https://www.ucsctree.net | https://www.ucsctree.net/contact | https://www.tiktok.com/@millsvining/video/7662516392750566687 | https://www.instagram.com/ucsc.nets/ | https://www.google.com/search?q=site:reddit.com+UCSC+%22tree+nets%22",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.062,
+     37.0005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-002",
+    "name": "Cave Gulch tree nets (off Empire Grade, west edge of UCSC)",
+    "category": 2,
+    "categoryName": "Strong evidence",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 1.5,
+    "locationConfidence": "low-medium",
+    "reasoning": "Facebook Bay Area Hikers post (Apr 23 2025) places nets 'on the Cave Gulch Trail' at the Cave Gulch trailhead; a Facebook answer says Cave Gulch near Empire Grade and UCSC is popular 'for its tree nets'. Centre is a published Cave Gulch GPS reference point (36.9911,-122.0717) on the gulch below Empire Grade; radius covers the gulch trail corridor. Cave Gulch also hosts sensitive caves (Empire Cave) - stay on trail.",
+    "distanceMi": 26.1,
+    "inRadius": true,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "unknown (gulch forest, likely canopy only)",
+    "access": "unpermitted",
+    "sources": "https://www.google.com/search?q=%22Cave+Gulch%22+tree+nets+facebook+bay+area+hikers | https://www.google.com/search?q=Cave+Gulch+Santa+Cruz+Hiking+Trail+Guide+facebook+tree+nets",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.0717,
+       37.00457
+      ],
+      [
+       -122.07005,
+       37.00451
+      ],
+      [
+       -122.06841,
+       37.00432
+      ],
+      [
+       -122.0668,
+       37.00399
+      ],
+      [
+       -122.06524,
+       37.00355
+      ],
+      [
+       -122.06375,
+       37.00298
+      ],
+      [
+       -122.06233,
+       37.0023
+      ],
+      [
+       -122.061,
+       37.00152
+      ],
+      [
+       -122.05977,
+       37.00063
+      ],
+      [
+       -122.05866,
+       36.99965
+      ],
+      [
+       -122.05767,
+       36.99859
+      ],
+      [
+       -122.05682,
+       36.99745
+      ],
+      [
+       -122.05611,
+       36.99626
+      ],
+      [
+       -122.05556,
+       36.99501
+      ],
+      [
+       -122.05515,
+       36.99373
+      ],
+      [
+       -122.05491,
+       36.99242
+      ],
+      [
+       -122.05483,
+       36.9911
+      ],
+      [
+       -122.05491,
+       36.98978
+      ],
+      [
+       -122.05515,
+       36.98847
+      ],
+      [
+       -122.05556,
+       36.98719
+      ],
+      [
+       -122.05611,
+       36.98594
+      ],
+      [
+       -122.05682,
+       36.98475
+      ],
+      [
+       -122.05767,
+       36.98361
+      ],
+      [
+       -122.05866,
+       36.98255
+      ],
+      [
+       -122.05977,
+       36.98157
+      ],
+      [
+       -122.061,
+       36.98068
+      ],
+      [
+       -122.06233,
+       36.9799
+      ],
+      [
+       -122.06375,
+       36.97922
+      ],
+      [
+       -122.06524,
+       36.97865
+      ],
+      [
+       -122.0668,
+       36.97821
+      ],
+      [
+       -122.06841,
+       36.97788
+      ],
+      [
+       -122.07005,
+       36.97769
+      ],
+      [
+       -122.0717,
+       36.97763
+      ],
+      [
+       -122.07335,
+       36.97769
+      ],
+      [
+       -122.07499,
+       36.97788
+      ],
+      [
+       -122.0766,
+       36.97821
+      ],
+      [
+       -122.07816,
+       36.97865
+      ],
+      [
+       -122.07965,
+       36.97922
+      ],
+      [
+       -122.08107,
+       36.9799
+      ],
+      [
+       -122.0824,
+       36.98068
+      ],
+      [
+       -122.08363,
+       36.98157
+      ],
+      [
+       -122.08474,
+       36.98255
+      ],
+      [
+       -122.08573,
+       36.98361
+      ],
+      [
+       -122.08658,
+       36.98475
+      ],
+      [
+       -122.08729,
+       36.98594
+      ],
+      [
+       -122.08784,
+       36.98719
+      ],
+      [
+       -122.08825,
+       36.98847
+      ],
+      [
+       -122.08849,
+       36.98978
+      ],
+      [
+       -122.08857,
+       36.9911
+      ],
+      [
+       -122.08849,
+       36.99242
+      ],
+      [
+       -122.08825,
+       36.99373
+      ],
+      [
+       -122.08784,
+       36.99501
+      ],
+      [
+       -122.08729,
+       36.99626
+      ],
+      [
+       -122.08658,
+       36.99745
+      ],
+      [
+       -122.08573,
+       36.99859
+      ],
+      [
+       -122.08474,
+       36.99965
+      ],
+      [
+       -122.08363,
+       37.00063
+      ],
+      [
+       -122.0824,
+       37.00152
+      ],
+      [
+       -122.08107,
+       37.0023
+      ],
+      [
+       -122.07965,
+       37.00298
+      ],
+      [
+       -122.07816,
+       37.00355
+      ],
+      [
+       -122.0766,
+       37.00399
+      ],
+      [
+       -122.07499,
+       37.00432
+      ],
+      [
+       -122.07335,
+       37.00451
+      ],
+      [
+       -122.0717,
+       37.00457
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-002",
+    "name": "Cave Gulch tree nets (off Empire Grade, west edge of UCSC)",
+    "category": 2,
+    "categoryName": "Strong evidence",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 1.5,
+    "locationConfidence": "low-medium",
+    "reasoning": "Facebook Bay Area Hikers post (Apr 23 2025) places nets 'on the Cave Gulch Trail' at the Cave Gulch trailhead; a Facebook answer says Cave Gulch near Empire Grade and UCSC is popular 'for its tree nets'. Centre is a published Cave Gulch GPS reference point (36.9911,-122.0717) on the gulch below Empire Grade; radius covers the gulch trail corridor. Cave Gulch also hosts sensitive caves (Empire Cave) - stay on trail.",
+    "distanceMi": 26.1,
+    "inRadius": true,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "unknown (gulch forest, likely canopy only)",
+    "access": "unpermitted",
+    "sources": "https://www.google.com/search?q=%22Cave+Gulch%22+tree+nets+facebook+bay+area+hikers | https://www.google.com/search?q=Cave+Gulch+Santa+Cruz+Hiking+Trail+Guide+facebook+tree+nets",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0717,
+     36.9911
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-003",
+    "name": "O2 Pinecone Treehouse net lounge (TreeNet Willy's, 2019)",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 5,
+    "locationConfidence": "low",
+    "reasoning": "The O2 Pinecone treehouse rental is reported in Bonny Doon, about 9 miles north of Santa Cruz. The exact address is only released to guests, so the circle covers the Bonny Doon area.",
+    "distanceMi": 24.1,
+    "inRadius": true,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "forest canopy",
+    "access": "paid rental (if net still present)",
+    "sources": "https://treenetwillys.com/gallery | https://www.uniqhotels.com/o2-treehouse-pinecone/",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.15,
+       37.10492
+      ],
+      [
+       -122.14448,
+       37.1047
+      ],
+      [
+       -122.13902,
+       37.10405
+      ],
+      [
+       -122.13366,
+       37.10298
+      ],
+      [
+       -122.12846,
+       37.1015
+      ],
+      [
+       -122.12347,
+       37.09961
+      ],
+      [
+       -122.11873,
+       37.09735
+      ],
+      [
+       -122.11429,
+       37.09472
+      ],
+      [
+       -122.1102,
+       37.09176
+      ],
+      [
+       -122.10649,
+       37.08849
+      ],
+      [
+       -122.1032,
+       37.08495
+      ],
+      [
+       -122.10036,
+       37.08117
+      ],
+      [
+       -122.098,
+       37.07719
+      ],
+      [
+       -122.09614,
+       37.07304
+      ],
+      [
+       -122.0948,
+       37.06876
+      ],
+      [
+       -122.09399,
+       37.0644
+      ],
+      [
+       -122.09372,
+       37.06
+      ],
+      [
+       -122.09399,
+       37.0556
+      ],
+      [
+       -122.0948,
+       37.05124
+      ],
+      [
+       -122.09614,
+       37.04696
+      ],
+      [
+       -122.098,
+       37.04281
+      ],
+      [
+       -122.10036,
+       37.03883
+      ],
+      [
+       -122.1032,
+       37.03505
+      ],
+      [
+       -122.10649,
+       37.03151
+      ],
+      [
+       -122.1102,
+       37.02824
+      ],
+      [
+       -122.11429,
+       37.02528
+      ],
+      [
+       -122.11873,
+       37.02265
+      ],
+      [
+       -122.12347,
+       37.02039
+      ],
+      [
+       -122.12846,
+       37.0185
+      ],
+      [
+       -122.13366,
+       37.01702
+      ],
+      [
+       -122.13902,
+       37.01595
+      ],
+      [
+       -122.14448,
+       37.0153
+      ],
+      [
+       -122.15,
+       37.01508
+      ],
+      [
+       -122.15552,
+       37.0153
+      ],
+      [
+       -122.16098,
+       37.01595
+      ],
+      [
+       -122.16634,
+       37.01702
+      ],
+      [
+       -122.17154,
+       37.0185
+      ],
+      [
+       -122.17653,
+       37.02039
+      ],
+      [
+       -122.18127,
+       37.02265
+      ],
+      [
+       -122.18571,
+       37.02528
+      ],
+      [
+       -122.1898,
+       37.02824
+      ],
+      [
+       -122.19351,
+       37.03151
+      ],
+      [
+       -122.1968,
+       37.03505
+      ],
+      [
+       -122.19964,
+       37.03883
+      ],
+      [
+       -122.202,
+       37.04281
+      ],
+      [
+       -122.20386,
+       37.04696
+      ],
+      [
+       -122.2052,
+       37.05124
+      ],
+      [
+       -122.20601,
+       37.0556
+      ],
+      [
+       -122.20628,
+       37.06
+      ],
+      [
+       -122.20601,
+       37.0644
+      ],
+      [
+       -122.2052,
+       37.06876
+      ],
+      [
+       -122.20386,
+       37.07304
+      ],
+      [
+       -122.202,
+       37.07719
+      ],
+      [
+       -122.19964,
+       37.08117
+      ],
+      [
+       -122.1968,
+       37.08495
+      ],
+      [
+       -122.19351,
+       37.08849
+      ],
+      [
+       -122.1898,
+       37.09176
+      ],
+      [
+       -122.18571,
+       37.09472
+      ],
+      [
+       -122.18127,
+       37.09735
+      ],
+      [
+       -122.17653,
+       37.09961
+      ],
+      [
+       -122.17154,
+       37.1015
+      ],
+      [
+       -122.16634,
+       37.10298
+      ],
+      [
+       -122.16098,
+       37.10405
+      ],
+      [
+       -122.15552,
+       37.1047
+      ],
+      [
+       -122.15,
+       37.10492
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-003",
+    "name": "O2 Pinecone Treehouse net lounge (TreeNet Willy's, 2019)",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 5,
+    "locationConfidence": "low",
+    "reasoning": "The O2 Pinecone treehouse rental is reported in Bonny Doon, about 9 miles north of Santa Cruz. The exact address is only released to guests, so the circle covers the Bonny Doon area.",
+    "distanceMi": 24.1,
+    "inRadius": true,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "forest canopy",
+    "access": "paid rental (if net still present)",
+    "sources": "https://treenetwillys.com/gallery | https://www.uniqhotels.com/o2-treehouse-pinecone/",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.15,
+     37.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-009",
+    "name": "Mount Tamalpais secret sky hammocks (NetsbySean and others)",
+    "category": 2,
+    "categoryName": "Strong evidence",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 4,
+    "locationConfidence": "low",
+    "reasoning": "SF Standard places ~17 nets in Mt. Tam redwood / Douglas-fir woods with views of fog through the Golden Gate and sunrise over the Bay, which implies south- and east-facing slopes; r/Treenets thread is titled 'The tree net at Mount Tamalpais State Park'. Centre is the south flank of Mt. Tam State Park above Mill Valley; makers swear visitors to secrecy, so no tighter fix is possible.",
+    "distanceMi": 55.0,
+    "inRadius": false,
+    "marin": true,
+    "heightFt": 80,
+    "viewType": "panoramic (some nets)",
+    "access": "unpermitted",
+    "sources": "https://sfstandard.com/2023/08/26/secret-bay/ | https://www.google.com/search?q=site:reddit.com+%22tree+net+at+Mount+Tamalpais%22 | https://www.tiktok.com/discover/tree-nets-mt-tam",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.59,
+       37.94093
+      ],
+      [
+       -122.58554,
+       37.94076
+      ],
+      [
+       -122.58112,
+       37.94024
+      ],
+      [
+       -122.57678,
+       37.93939
+      ],
+      [
+       -122.57257,
+       37.9382
+      ],
+      [
+       -122.56853,
+       37.93669
+      ],
+      [
+       -122.5647,
+       37.93488
+      ],
+      [
+       -122.56111,
+       37.93278
+      ],
+      [
+       -122.5578,
+       37.93041
+      ],
+      [
+       -122.5548,
+       37.9278
+      ],
+      [
+       -122.55213,
+       37.92496
+      ],
+      [
+       -122.54984,
+       37.92194
+      ],
+      [
+       -122.54793,
+       37.91875
+      ],
+      [
+       -122.54642,
+       37.91543
+      ],
+      [
+       -122.54534,
+       37.91201
+      ],
+      [
+       -122.54468,
+       37.90852
+      ],
+      [
+       -122.54446,
+       37.905
+      ],
+      [
+       -122.54468,
+       37.90148
+      ],
+      [
+       -122.54534,
+       37.89799
+      ],
+      [
+       -122.54642,
+       37.89457
+      ],
+      [
+       -122.54793,
+       37.89125
+      ],
+      [
+       -122.54984,
+       37.88806
+      ],
+      [
+       -122.55213,
+       37.88504
+      ],
+      [
+       -122.5548,
+       37.8822
+      ],
+      [
+       -122.5578,
+       37.87959
+      ],
+      [
+       -122.56111,
+       37.87722
+      ],
+      [
+       -122.5647,
+       37.87512
+      ],
+      [
+       -122.56853,
+       37.87331
+      ],
+      [
+       -122.57257,
+       37.8718
+      ],
+      [
+       -122.57678,
+       37.87061
+      ],
+      [
+       -122.58112,
+       37.86976
+      ],
+      [
+       -122.58554,
+       37.86924
+      ],
+      [
+       -122.59,
+       37.86907
+      ],
+      [
+       -122.59446,
+       37.86924
+      ],
+      [
+       -122.59888,
+       37.86976
+      ],
+      [
+       -122.60322,
+       37.87061
+      ],
+      [
+       -122.60743,
+       37.8718
+      ],
+      [
+       -122.61147,
+       37.87331
+      ],
+      [
+       -122.6153,
+       37.87512
+      ],
+      [
+       -122.61889,
+       37.87722
+      ],
+      [
+       -122.6222,
+       37.87959
+      ],
+      [
+       -122.6252,
+       37.8822
+      ],
+      [
+       -122.62787,
+       37.88504
+      ],
+      [
+       -122.63016,
+       37.88806
+      ],
+      [
+       -122.63207,
+       37.89125
+      ],
+      [
+       -122.63358,
+       37.89457
+      ],
+      [
+       -122.63466,
+       37.89799
+      ],
+      [
+       -122.63532,
+       37.90148
+      ],
+      [
+       -122.63554,
+       37.905
+      ],
+      [
+       -122.63532,
+       37.90852
+      ],
+      [
+       -122.63466,
+       37.91201
+      ],
+      [
+       -122.63358,
+       37.91543
+      ],
+      [
+       -122.63207,
+       37.91875
+      ],
+      [
+       -122.63016,
+       37.92194
+      ],
+      [
+       -122.62787,
+       37.92496
+      ],
+      [
+       -122.6252,
+       37.9278
+      ],
+      [
+       -122.6222,
+       37.93041
+      ],
+      [
+       -122.61889,
+       37.93278
+      ],
+      [
+       -122.6153,
+       37.93488
+      ],
+      [
+       -122.61147,
+       37.93669
+      ],
+      [
+       -122.60743,
+       37.9382
+      ],
+      [
+       -122.60322,
+       37.93939
+      ],
+      [
+       -122.59888,
+       37.94024
+      ],
+      [
+       -122.59446,
+       37.94076
+      ],
+      [
+       -122.59,
+       37.94093
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-009",
+    "name": "Mount Tamalpais secret sky hammocks (NetsbySean and others)",
+    "category": 2,
+    "categoryName": "Strong evidence",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 4,
+    "locationConfidence": "low",
+    "reasoning": "SF Standard places ~17 nets in Mt. Tam redwood / Douglas-fir woods with views of fog through the Golden Gate and sunrise over the Bay, which implies south- and east-facing slopes; r/Treenets thread is titled 'The tree net at Mount Tamalpais State Park'. Centre is the south flank of Mt. Tam State Park above Mill Valley; makers swear visitors to secrecy, so no tighter fix is possible.",
+    "distanceMi": 55.0,
+    "inRadius": false,
+    "marin": true,
+    "heightFt": 80,
+    "viewType": "panoramic (some nets)",
+    "access": "unpermitted",
+    "sources": "https://sfstandard.com/2023/08/26/secret-bay/ | https://www.google.com/search?q=site:reddit.com+%22tree+net+at+Mount+Tamalpais%22 | https://www.tiktok.com/discover/tree-nets-mt-tam",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.59,
+     37.905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-010",
+    "name": "'Sleep Up High in a Redwood Tree-net' (Hipcamp)",
+    "category": 1,
+    "categoryName": "Verified",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 3,
+    "locationConfidence": "medium",
+    "reasoning": "Hipcamp lists the site in San Geronimo, CA and hides the exact address until booking. Centre is San Geronimo village; radius covers the valley.",
+    "distanceMi": 63.1,
+    "inRadius": false,
+    "marin": true,
+    "heightFt": 20,
+    "viewType": "forest canopy",
+    "access": "bookable (paid)",
+    "sources": "https://www.hipcamp.com/en-US/land/california-sleep-up-high-in-a-redwood-tree-net-2ejhzvlq",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.663,
+       38.03945
+      ],
+      [
+       -122.65965,
+       38.03932
+      ],
+      [
+       -122.65633,
+       38.03893
+      ],
+      [
+       -122.65307,
+       38.03829
+      ],
+      [
+       -122.64991,
+       38.0374
+      ],
+      [
+       -122.64688,
+       38.03627
+      ],
+      [
+       -122.644,
+       38.03491
+      ],
+      [
+       -122.6413,
+       38.03333
+      ],
+      [
+       -122.63881,
+       38.03156
+      ],
+      [
+       -122.63656,
+       38.0296
+      ],
+      [
+       -122.63456,
+       38.02747
+      ],
+      [
+       -122.63283,
+       38.0252
+      ],
+      [
+       -122.6314,
+       38.02281
+      ],
+      [
+       -122.63027,
+       38.02032
+      ],
+      [
+       -122.62945,
+       38.01776
+      ],
+      [
+       -122.62896,
+       38.01514
+      ],
+      [
+       -122.62879,
+       38.0125
+      ],
+      [
+       -122.62896,
+       38.00986
+      ],
+      [
+       -122.62945,
+       38.00724
+      ],
+      [
+       -122.63027,
+       38.00468
+      ],
+      [
+       -122.6314,
+       38.00219
+      ],
+      [
+       -122.63283,
+       37.9998
+      ],
+      [
+       -122.63456,
+       37.99753
+      ],
+      [
+       -122.63656,
+       37.9954
+      ],
+      [
+       -122.63881,
+       37.99344
+      ],
+      [
+       -122.6413,
+       37.99167
+      ],
+      [
+       -122.644,
+       37.99009
+      ],
+      [
+       -122.64688,
+       37.98873
+      ],
+      [
+       -122.64991,
+       37.9876
+      ],
+      [
+       -122.65307,
+       37.98671
+      ],
+      [
+       -122.65633,
+       37.98607
+      ],
+      [
+       -122.65965,
+       37.98568
+      ],
+      [
+       -122.663,
+       37.98555
+      ],
+      [
+       -122.66635,
+       37.98568
+      ],
+      [
+       -122.66967,
+       37.98607
+      ],
+      [
+       -122.67293,
+       37.98671
+      ],
+      [
+       -122.67609,
+       37.9876
+      ],
+      [
+       -122.67912,
+       37.98873
+      ],
+      [
+       -122.682,
+       37.99009
+      ],
+      [
+       -122.6847,
+       37.99167
+      ],
+      [
+       -122.68719,
+       37.99344
+      ],
+      [
+       -122.68944,
+       37.9954
+      ],
+      [
+       -122.69144,
+       37.99753
+      ],
+      [
+       -122.69317,
+       37.9998
+      ],
+      [
+       -122.6946,
+       38.00219
+      ],
+      [
+       -122.69573,
+       38.00468
+      ],
+      [
+       -122.69655,
+       38.00724
+      ],
+      [
+       -122.69704,
+       38.00986
+      ],
+      [
+       -122.69721,
+       38.0125
+      ],
+      [
+       -122.69704,
+       38.01514
+      ],
+      [
+       -122.69655,
+       38.01776
+      ],
+      [
+       -122.69573,
+       38.02032
+      ],
+      [
+       -122.6946,
+       38.02281
+      ],
+      [
+       -122.69317,
+       38.0252
+      ],
+      [
+       -122.69144,
+       38.02747
+      ],
+      [
+       -122.68944,
+       38.0296
+      ],
+      [
+       -122.68719,
+       38.03156
+      ],
+      [
+       -122.6847,
+       38.03333
+      ],
+      [
+       -122.682,
+       38.03491
+      ],
+      [
+       -122.67912,
+       38.03627
+      ],
+      [
+       -122.67609,
+       38.0374
+      ],
+      [
+       -122.67293,
+       38.03829
+      ],
+      [
+       -122.66967,
+       38.03893
+      ],
+      [
+       -122.66635,
+       38.03932
+      ],
+      [
+       -122.663,
+       38.03945
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-010",
+    "name": "'Sleep Up High in a Redwood Tree-net' (Hipcamp)",
+    "category": 1,
+    "categoryName": "Verified",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 3,
+    "locationConfidence": "medium",
+    "reasoning": "Hipcamp lists the site in San Geronimo, CA and hides the exact address until booking. Centre is San Geronimo village; radius covers the valley.",
+    "distanceMi": 63.1,
+    "inRadius": false,
+    "marin": true,
+    "heightFt": 20,
+    "viewType": "forest canopy",
+    "access": "bookable (paid)",
+    "sources": "https://www.hipcamp.com/en-US/land/california-sleep-up-high-in-a-redwood-tree-net-2ejhzvlq",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.663,
+     38.0125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-011",
+    "name": "Lands End tree net (Golden Gate view)",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 1,
+    "locationConfidence": "low",
+    "reasoning": "TikTok caption '📍lands end, san francisco' and title 'A View of the Golden Gate Bridge' place it in the cypress/pine bluffs of Lands End; a Google 'Hidden Treehouse SF Lands End' topic also exists. Centre is the Lands End Trail midpoint.",
+    "distanceMi": 45.9,
+    "inRadius": false,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "panoramic (claimed)",
+    "access": "unpermitted",
+    "sources": "https://www.google.com/search?q=415.urbex+%22Lands+End+Tree+Net%22",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.506,
+       37.79348
+      ],
+      [
+       -122.50489,
+       37.79344
+      ],
+      [
+       -122.50378,
+       37.79331
+      ],
+      [
+       -122.5027,
+       37.7931
+      ],
+      [
+       -122.50165,
+       37.7928
+      ],
+      [
+       -122.50064,
+       37.79242
+      ],
+      [
+       -122.49969,
+       37.79197
+      ],
+      [
+       -122.49879,
+       37.79144
+      ],
+      [
+       -122.49796,
+       37.79085
+      ],
+      [
+       -122.49721,
+       37.7902
+      ],
+      [
+       -122.49655,
+       37.78949
+      ],
+      [
+       -122.49598,
+       37.78873
+      ],
+      [
+       -122.4955,
+       37.78794
+      ],
+      [
+       -122.49512,
+       37.78711
+      ],
+      [
+       -122.49485,
+       37.78625
+      ],
+      [
+       -122.49469,
+       37.78538
+      ],
+      [
+       -122.49463,
+       37.7845
+      ],
+      [
+       -122.49469,
+       37.78362
+      ],
+      [
+       -122.49485,
+       37.78275
+      ],
+      [
+       -122.49512,
+       37.78189
+      ],
+      [
+       -122.4955,
+       37.78106
+      ],
+      [
+       -122.49598,
+       37.78027
+      ],
+      [
+       -122.49655,
+       37.77951
+      ],
+      [
+       -122.49721,
+       37.7788
+      ],
+      [
+       -122.49796,
+       37.77815
+      ],
+      [
+       -122.49879,
+       37.77756
+      ],
+      [
+       -122.49969,
+       37.77703
+      ],
+      [
+       -122.50064,
+       37.77658
+      ],
+      [
+       -122.50165,
+       37.7762
+      ],
+      [
+       -122.5027,
+       37.7759
+      ],
+      [
+       -122.50378,
+       37.77569
+      ],
+      [
+       -122.50489,
+       37.77556
+      ],
+      [
+       -122.506,
+       37.77552
+      ],
+      [
+       -122.50711,
+       37.77556
+      ],
+      [
+       -122.50822,
+       37.77569
+      ],
+      [
+       -122.5093,
+       37.7759
+      ],
+      [
+       -122.51035,
+       37.7762
+      ],
+      [
+       -122.51136,
+       37.77658
+      ],
+      [
+       -122.51231,
+       37.77703
+      ],
+      [
+       -122.51321,
+       37.77756
+      ],
+      [
+       -122.51404,
+       37.77815
+      ],
+      [
+       -122.51479,
+       37.7788
+      ],
+      [
+       -122.51545,
+       37.77951
+      ],
+      [
+       -122.51602,
+       37.78027
+      ],
+      [
+       -122.5165,
+       37.78106
+      ],
+      [
+       -122.51688,
+       37.78189
+      ],
+      [
+       -122.51715,
+       37.78275
+      ],
+      [
+       -122.51731,
+       37.78362
+      ],
+      [
+       -122.51737,
+       37.7845
+      ],
+      [
+       -122.51731,
+       37.78538
+      ],
+      [
+       -122.51715,
+       37.78625
+      ],
+      [
+       -122.51688,
+       37.78711
+      ],
+      [
+       -122.5165,
+       37.78794
+      ],
+      [
+       -122.51602,
+       37.78873
+      ],
+      [
+       -122.51545,
+       37.78949
+      ],
+      [
+       -122.51479,
+       37.7902
+      ],
+      [
+       -122.51404,
+       37.79085
+      ],
+      [
+       -122.51321,
+       37.79144
+      ],
+      [
+       -122.51231,
+       37.79197
+      ],
+      [
+       -122.51136,
+       37.79242
+      ],
+      [
+       -122.51035,
+       37.7928
+      ],
+      [
+       -122.5093,
+       37.7931
+      ],
+      [
+       -122.50822,
+       37.79331
+      ],
+      [
+       -122.50711,
+       37.79344
+      ],
+      [
+       -122.506,
+       37.79348
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-011",
+    "name": "Lands End tree net (Golden Gate view)",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 1,
+    "locationConfidence": "low",
+    "reasoning": "TikTok caption '📍lands end, san francisco' and title 'A View of the Golden Gate Bridge' place it in the cypress/pine bluffs of Lands End; a Google 'Hidden Treehouse SF Lands End' topic also exists. Centre is the Lands End Trail midpoint.",
+    "distanceMi": 45.9,
+    "inRadius": false,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "panoramic (claimed)",
+    "access": "unpermitted",
+    "sources": "https://www.google.com/search?q=415.urbex+%22Lands+End+Tree+Net%22",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.506,
+     37.7845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-012",
+    "name": "West Marin ridge nets: Stinson Beach / McKennan Gulch",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 3,
+    "locationConfidence": "low",
+    "reasoning": "Two TikTok topics ('Stinson Beach Treenet Adventures' by @bayurbex; 'Mckennan Gulch Trail in Bolinas' in tree-net search results). McKennan Gulch Trail climbs from Hwy 1 north of Stinson to Bolinas Ridge; both point to the same slope, so they are merged as one candidate area.",
+    "distanceMi": 58.5,
+    "inRadius": false,
+    "marin": true,
+    "heightFt": null,
+    "viewType": "unknown (ocean likely possible)",
+    "access": "unpermitted",
+    "sources": "https://www.google.com/search?q=bayurbex+Stinson+Beach+Treenet | https://www.google.com/search?q=Mckennan+gulch+trail+tree+net",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.655,
+       37.95195
+      ],
+      [
+       -122.65165,
+       37.95182
+      ],
+      [
+       -122.64833,
+       37.95143
+      ],
+      [
+       -122.64508,
+       37.95079
+      ],
+      [
+       -122.64193,
+       37.9499
+      ],
+      [
+       -122.6389,
+       37.94877
+      ],
+      [
+       -122.63602,
+       37.94741
+      ],
+      [
+       -122.63333,
+       37.94583
+      ],
+      [
+       -122.63084,
+       37.94406
+      ],
+      [
+       -122.62859,
+       37.9421
+      ],
+      [
+       -122.62659,
+       37.93997
+      ],
+      [
+       -122.62487,
+       37.9377
+      ],
+      [
+       -122.62344,
+       37.93531
+      ],
+      [
+       -122.62231,
+       37.93282
+      ],
+      [
+       -122.62149,
+       37.93026
+      ],
+      [
+       -122.621,
+       37.92764
+      ],
+      [
+       -122.62084,
+       37.925
+      ],
+      [
+       -122.621,
+       37.92236
+      ],
+      [
+       -122.62149,
+       37.91974
+      ],
+      [
+       -122.62231,
+       37.91718
+      ],
+      [
+       -122.62344,
+       37.91469
+      ],
+      [
+       -122.62487,
+       37.9123
+      ],
+      [
+       -122.62659,
+       37.91003
+      ],
+      [
+       -122.62859,
+       37.9079
+      ],
+      [
+       -122.63084,
+       37.90594
+      ],
+      [
+       -122.63333,
+       37.90417
+      ],
+      [
+       -122.63602,
+       37.90259
+      ],
+      [
+       -122.6389,
+       37.90123
+      ],
+      [
+       -122.64193,
+       37.9001
+      ],
+      [
+       -122.64508,
+       37.89921
+      ],
+      [
+       -122.64833,
+       37.89857
+      ],
+      [
+       -122.65165,
+       37.89818
+      ],
+      [
+       -122.655,
+       37.89805
+      ],
+      [
+       -122.65835,
+       37.89818
+      ],
+      [
+       -122.66167,
+       37.89857
+      ],
+      [
+       -122.66492,
+       37.89921
+      ],
+      [
+       -122.66807,
+       37.9001
+      ],
+      [
+       -122.6711,
+       37.90123
+      ],
+      [
+       -122.67398,
+       37.90259
+      ],
+      [
+       -122.67667,
+       37.90417
+      ],
+      [
+       -122.67916,
+       37.90594
+      ],
+      [
+       -122.68141,
+       37.9079
+      ],
+      [
+       -122.68341,
+       37.91003
+      ],
+      [
+       -122.68513,
+       37.9123
+      ],
+      [
+       -122.68656,
+       37.91469
+      ],
+      [
+       -122.68769,
+       37.91718
+      ],
+      [
+       -122.68851,
+       37.91974
+      ],
+      [
+       -122.689,
+       37.92236
+      ],
+      [
+       -122.68916,
+       37.925
+      ],
+      [
+       -122.689,
+       37.92764
+      ],
+      [
+       -122.68851,
+       37.93026
+      ],
+      [
+       -122.68769,
+       37.93282
+      ],
+      [
+       -122.68656,
+       37.93531
+      ],
+      [
+       -122.68513,
+       37.9377
+      ],
+      [
+       -122.68341,
+       37.93997
+      ],
+      [
+       -122.68141,
+       37.9421
+      ],
+      [
+       -122.67916,
+       37.94406
+      ],
+      [
+       -122.67667,
+       37.94583
+      ],
+      [
+       -122.67398,
+       37.94741
+      ],
+      [
+       -122.6711,
+       37.94877
+      ],
+      [
+       -122.66807,
+       37.9499
+      ],
+      [
+       -122.66492,
+       37.95079
+      ],
+      [
+       -122.66167,
+       37.95143
+      ],
+      [
+       -122.65835,
+       37.95182
+      ],
+      [
+       -122.655,
+       37.95195
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-012",
+    "name": "West Marin ridge nets: Stinson Beach / McKennan Gulch",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 3,
+    "locationConfidence": "low",
+    "reasoning": "Two TikTok topics ('Stinson Beach Treenet Adventures' by @bayurbex; 'Mckennan Gulch Trail in Bolinas' in tree-net search results). McKennan Gulch Trail climbs from Hwy 1 north of Stinson to Bolinas Ridge; both point to the same slope, so they are merged as one candidate area.",
+    "distanceMi": 58.5,
+    "inRadius": false,
+    "marin": true,
+    "heightFt": null,
+    "viewType": "unknown (ocean likely possible)",
+    "access": "unpermitted",
+    "sources": "https://www.google.com/search?q=bayurbex+Stinson+Beach+Treenet | https://www.google.com/search?q=Mckennan+gulch+trail+tree+net",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.655,
+     37.925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-013",
+    "name": "Claremont Canyon / Panoramic Way nets (East Bay)",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 1.5,
+    "locationConfidence": "very low",
+    "reasoning": "Only source is a Google AI summary naming Stonewall Rd / Panoramic Trail. Weakest lead in the database.",
+    "distanceMi": 41.2,
+    "inRadius": false,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "unknown (claimed west-facing bay view)",
+    "access": "unknown",
+    "sources": "https://www.google.com/search?q=%22Bay+Area+Secret+Tree+Nets%22",
+    "kind": "search-area"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.235,
+       37.87847
+      ],
+      [
+       -122.23333,
+       37.87841
+      ],
+      [
+       -122.23167,
+       37.87822
+      ],
+      [
+       -122.23005,
+       37.87789
+      ],
+      [
+       -122.22847,
+       37.87745
+      ],
+      [
+       -122.22695,
+       37.87688
+      ],
+      [
+       -122.22552,
+       37.8762
+      ],
+      [
+       -122.22417,
+       37.87542
+      ],
+      [
+       -122.22293,
+       37.87453
+      ],
+      [
+       -122.22181,
+       37.87355
+      ],
+      [
+       -122.22081,
+       37.87249
+      ],
+      [
+       -122.21995,
+       37.87135
+      ],
+      [
+       -122.21923,
+       37.87016
+      ],
+      [
+       -122.21867,
+       37.86891
+      ],
+      [
+       -122.21826,
+       37.86763
+      ],
+      [
+       -122.21801,
+       37.86632
+      ],
+      [
+       -122.21793,
+       37.865
+      ],
+      [
+       -122.21801,
+       37.86368
+      ],
+      [
+       -122.21826,
+       37.86237
+      ],
+      [
+       -122.21867,
+       37.86109
+      ],
+      [
+       -122.21923,
+       37.85984
+      ],
+      [
+       -122.21995,
+       37.85865
+      ],
+      [
+       -122.22081,
+       37.85751
+      ],
+      [
+       -122.22181,
+       37.85645
+      ],
+      [
+       -122.22293,
+       37.85547
+      ],
+      [
+       -122.22417,
+       37.85458
+      ],
+      [
+       -122.22552,
+       37.8538
+      ],
+      [
+       -122.22695,
+       37.85312
+      ],
+      [
+       -122.22847,
+       37.85255
+      ],
+      [
+       -122.23005,
+       37.85211
+      ],
+      [
+       -122.23167,
+       37.85178
+      ],
+      [
+       -122.23333,
+       37.85159
+      ],
+      [
+       -122.235,
+       37.85153
+      ],
+      [
+       -122.23667,
+       37.85159
+      ],
+      [
+       -122.23833,
+       37.85178
+      ],
+      [
+       -122.23995,
+       37.85211
+      ],
+      [
+       -122.24153,
+       37.85255
+      ],
+      [
+       -122.24305,
+       37.85312
+      ],
+      [
+       -122.24448,
+       37.8538
+      ],
+      [
+       -122.24583,
+       37.85458
+      ],
+      [
+       -122.24707,
+       37.85547
+      ],
+      [
+       -122.24819,
+       37.85645
+      ],
+      [
+       -122.24919,
+       37.85751
+      ],
+      [
+       -122.25005,
+       37.85865
+      ],
+      [
+       -122.25077,
+       37.85984
+      ],
+      [
+       -122.25133,
+       37.86109
+      ],
+      [
+       -122.25174,
+       37.86237
+      ],
+      [
+       -122.25199,
+       37.86368
+      ],
+      [
+       -122.25207,
+       37.865
+      ],
+      [
+       -122.25199,
+       37.86632
+      ],
+      [
+       -122.25174,
+       37.86763
+      ],
+      [
+       -122.25133,
+       37.86891
+      ],
+      [
+       -122.25077,
+       37.87016
+      ],
+      [
+       -122.25005,
+       37.87135
+      ],
+      [
+       -122.24919,
+       37.87249
+      ],
+      [
+       -122.24819,
+       37.87355
+      ],
+      [
+       -122.24707,
+       37.87453
+      ],
+      [
+       -122.24583,
+       37.87542
+      ],
+      [
+       -122.24448,
+       37.8762
+      ],
+      [
+       -122.24305,
+       37.87688
+      ],
+      [
+       -122.24153,
+       37.87745
+      ],
+      [
+       -122.23995,
+       37.87789
+      ],
+      [
+       -122.23833,
+       37.87822
+      ],
+      [
+       -122.23667,
+       37.87841
+      ],
+      [
+       -122.235,
+       37.87847
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "TN-013",
+    "name": "Claremont Canyon / Panoramic Way nets (East Bay)",
+    "category": 3,
+    "categoryName": "Unconfirmed",
+    "precision": "triangulated",
+    "approximate": true,
+    "radiusKm": 1.5,
+    "locationConfidence": "very low",
+    "reasoning": "Only source is a Google AI summary naming Stonewall Rd / Panoramic Trail. Weakest lead in the database.",
+    "distanceMi": 41.2,
+    "inRadius": false,
+    "marin": false,
+    "heightFt": null,
+    "viewType": "unknown (claimed west-facing bay view)",
+    "access": "unknown",
+    "sources": "https://www.google.com/search?q=%22Bay+Area+Secret+Tree+Nets%22",
+    "kind": "search-area-centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.235,
+     37.865
+    ]
+   }
+  }
+ ]
+}
