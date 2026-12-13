@@ -1,0 +1,66 @@
+name: Build unsigned IPA
+
+on:
+  push:
+    paths:
+      - "ios/**"
+      - "data/**"
+      - ".github/workflows/build-ipa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync research data into app bundle
+        run: cp data/treenets.json ios/TreeNetTracker/Resources/treenets.json
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Build (unsigned, device)
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project TreeNetTracker.xcodeproj \
+            -scheme TreeNetTracker \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tail -n 200
+
+      - name: Package IPA
+        working-directory: ios
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/TreeNetTracker.app Payload/
+          zip -qry TreeNetTracker.ipa Payload
+          ls -la TreeNetTracker.ipa
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TreeNetTracker-ipa
+          path: ios/TreeNetTracker.ipa
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${{ github.run_number }}"
+          gh release create "$TAG" ios/TreeNetTracker.ipa data/treenets.kml data/treenets.geojson \
+            --target "${{ github.sha }}" \
+            --title "TreeNet Tracker build ${{ github.run_number }}" \
+            --notes "Unsigned IPA for Sideloadly, plus KML/GeoJSON map data. Built from ${{ github.ref_name }} @ ${{ github.sha }}."

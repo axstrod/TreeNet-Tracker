@@ -1,0 +1,1028 @@
+{
+  "generated": "2026-12-13",
+  "reference": {
+    "name": "San Jose City Hall (200 E Santa Clara St)",
+    "lat": 37.3377,
+    "lon": -121.8853
+  },
+  "radiusMi": 30,
+  "weights": {
+    "height": 0.2,
+    "views": 0.35,
+    "viewDistance": 0.2,
+    "configuration": 0.1,
+    "environment": 0.1,
+    "access": 0.05
+  },
+  "categories": {
+    "1": "Verified",
+    "2": "Strong evidence",
+    "3": "Unconfirmed",
+    "4": "Historical / unavailable"
+  },
+  "candidates": [
+    {
+      "id": "TN-001",
+      "name": "UCSC campus forest tree nets (Weavers of Santa Cruz / @ucsc.nets)",
+      "region": "Santa Cruz, UC Santa Cruz upper campus forest",
+      "category": 2,
+      "location": {
+        "type": "triangulated",
+        "lat": 37.0005,
+        "lon": -122.062,
+        "radiusKm": 2.5,
+        "reasoning": "Guild site says nets are woven in the forest around UCSC; r/UCSC reply (2026) says there is at least one net within 10-20 min walk of each college; a Google-indexed summary also cites Porter Meadow. Centre is the wooded upper campus between Porter/Kresge and Colleges 9/10; radius covers a 10-20 min walk from the colleges. The guild deliberately does not publish locations.",
+        "confidence": "low"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown. No source states net height.",
+      "viewType": "unknown (likely forest canopy)",
+      "viewDescription": "No source describes the view from a net. UCSC upper campus is dense redwood and Douglas-fir forest, so a canopy-only view is the most likely case, but this is an inference, not evidence.",
+      "configuration": "Guild describes weaving 'huge' treenets; large projects reserved for advanced classes. Number and layout of current nets not published.",
+      "environment": "Redwood / Douglas-fir forest on UCSC upper campus.",
+      "access": "UC Santa Cruz land. Nets are built by a guild 'NOT AFFILIATED WITH THE UNIVERSITY'. Guild: 'we cannot publicly disclose the locations of any treenets' and 'the best way to access our nets is by learning to weave' (free lessons, DM on Instagram). Tours planned but no dates. Treat as unpermitted; nets are periodically removed.",
+      "accessType": "unpermitted / guild-controlled",
+      "sources": [
+        {
+          "title": "UCSC Treenets (Weavers of Santa Cruz) home",
+          "url": "https://www.ucsctree.net",
+          "date": "2026",
+          "platform": "Website"
+        },
+        {
+          "title": "UCSC Treenets contact page (location policy, access via lessons)",
+          "url": "https://www.ucsctree.net/contact",
+          "date": "2026",
+          "platform": "Website"
+        },
+        {
+          "title": "TikTok @millsvining: 'UC Santa Cruz's New Treenet. TOURS This Fall 2026'",
+          "url": "https://www.tiktok.com/@millsvining/video/7662516392750566687",
+          "date": "2026-07-14",
+          "platform": "TikTok"
+        },
+        {
+          "title": "Instagram @ucsc.nets (1.8K followers, 23 posts)",
+          "url": "https://www.instagram.com/ucsc.nets/",
+          "date": "2026",
+          "platform": "Instagram"
+        },
+        {
+          "title": "r/UCSC 'Tree net location?' (old nets taken down, new ones up) and 'Where should I be looking in ucsc campus for the tree nets' (via Google)",
+          "url": "https://www.google.com/search?q=site:reddit.com+UCSC+%22tree+nets%22",
+          "date": "2026-05",
+          "platform": "Reddit (Google index)"
+        }
+      ],
+      "confirmed": [
+        "An active weaving guild builds treenets around UCSC (own website + Instagram).",
+        "Multiple independent Reddit users in 2024-2026 confirm nets exist in the campus forest and that older ones were taken down."
+      ],
+      "unknowns": [
+        "Exact location of any current net",
+        "Height above ground",
+        "View from the net",
+        "Whether any given net still stands today"
+      ],
+      "nextSteps": [
+        "Take a free weaving lesson via @ucsc.nets to be shown a net legitimately",
+        "Check guild Events page for the planned Fall 2026 tours"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [
+        "TN-002"
+      ],
+      "inRadius": true,
+      "scores": {
+        "height": null,
+        "views": null,
+        "viewDistance": null,
+        "configuration": 5,
+        "environment": 8,
+        "access": 3
+      },
+      "confidence": "low",
+      "distanceMi": 25.2,
+      "score": {
+        "weighted": null,
+        "coverage": 0.25,
+        "note": "Not ranked: under 50% of the weighted criteria have evidence."
+      }
+    },
+    {
+      "id": "TN-002",
+      "name": "Cave Gulch tree nets (off Empire Grade, west edge of UCSC)",
+      "region": "Santa Cruz, Cave Gulch near Empire Grade / UCSC / Wilder Ranch",
+      "category": 2,
+      "location": {
+        "type": "triangulated",
+        "lat": 36.9911,
+        "lon": -122.0717,
+        "radiusKm": 1.5,
+        "reasoning": "Facebook Bay Area Hikers post (Apr 23 2025) places nets 'on the Cave Gulch Trail' at the Cave Gulch trailhead; a Facebook answer says Cave Gulch near Empire Grade and UCSC is popular 'for its tree nets'. Centre is a published Cave Gulch GPS reference point (36.9911,-122.0717) on the gulch below Empire Grade; radius covers the gulch trail corridor. Cave Gulch also hosts sensitive caves (Empire Cave) - stay on trail.",
+        "confidence": "low-medium"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown. Video is 13 s, not accessible for measurement.",
+      "viewType": "unknown (gulch forest, likely canopy only)",
+      "viewDescription": "Cave Gulch is a wooded gulch, so long-distance views from a net are unlikely, but no source describes the view. One commenter calls it 'a beautiful experience'.",
+      "configuration": "Plural 'tree nets' mentioned; size not described.",
+      "environment": "Mixed redwood / oak forest in a limestone gulch with caves.",
+      "access": "Unpermitted installation on land near UCSC / Wilder Ranch boundary. Commenter notes it is 'a bit messy from the college kids that frequent it' and asks visitors to help clean up.",
+      "accessType": "unpermitted",
+      "sources": [
+        {
+          "title": "Facebook Bay Area Hikers: 'Has anyone else ran into the tree nets on Cave Gulch Trailhead in Santa Cruz?' (via Google)",
+          "url": "https://www.google.com/search?q=%22Cave+Gulch%22+tree+nets+facebook+bay+area+hikers",
+          "date": "2025-04-23",
+          "platform": "Facebook (Google index)"
+        },
+        {
+          "title": "Facebook answer page: Cave Gulch popular 'for its tree nets and small caves'",
+          "url": "https://www.google.com/search?q=Cave+Gulch+Santa+Cruz+Hiking+Trail+Guide+facebook+tree+nets",
+          "date": "2025",
+          "platform": "Facebook (Google index)"
+        }
+      ],
+      "confirmed": [
+        "At least one 2025 first-hand post with video of nets at Cave Gulch",
+        "A second Facebook page independently associates Cave Gulch with tree nets"
+      ],
+      "unknowns": [
+        "Exact net position in the gulch",
+        "Height",
+        "View",
+        "Still standing in Dec 2026?"
+      ],
+      "nextSteps": [
+        "Open the Facebook post in a logged-in browser and read the 5 comments for directions",
+        "Hike the Cave Gulch trail from Empire Grade and scan the canopy"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [
+        "TN-001"
+      ],
+      "inRadius": true,
+      "scores": {
+        "height": null,
+        "views": null,
+        "viewDistance": null,
+        "configuration": null,
+        "environment": 8,
+        "access": 3
+      },
+      "confidence": "low",
+      "distanceMi": 26.1,
+      "score": {
+        "weighted": null,
+        "coverage": 0.15,
+        "note": "Not ranked: under 50% of the weighted criteria have evidence."
+      }
+    },
+    {
+      "id": "TN-003",
+      "name": "O2 Pinecone Treehouse net lounge (TreeNet Willy's, 2019)",
+      "region": "Bonny Doon, Santa Cruz Mountains",
+      "category": 3,
+      "location": {
+        "type": "triangulated",
+        "lat": 37.06,
+        "lon": -122.15,
+        "radiusKm": 5,
+        "reasoning": "The O2 Pinecone treehouse rental is reported in Bonny Doon, about 9 miles north of Santa Cruz. The exact address is only released to guests, so the circle covers the Bonny Doon area.",
+        "confidence": "low"
+      },
+      "heightFt": null,
+      "heightNote": "Net height unknown. 33 ft (10 m) is the treehouse cabin height per UniqHotels; the net's own height is unknown.",
+      "viewType": "forest canopy",
+      "viewDescription": "Treehouse marketed for 360-degree views of the redwood forest (canopy views, not distant landscape).",
+      "configuration": "TreeNet Willy's gallery lists a 2019 'O2 Pinecone TreeHouse' project in Bonny Doon described as a lounge to relax in the canopy. Current rental pages do not mention a net.",
+      "environment": "Redwood forest.",
+      "access": "Was an Airbnb / Booking.com rental (~$300-350/night in 2019). Whether the net still exists and is included for guests is unconfirmed.",
+      "accessType": "paid rental (if net still present)",
+      "sources": [
+        {
+          "title": "TreeNet Willy's project gallery (O2 Pinecone TreeHouse, Bonny Doon, June 2019)",
+          "url": "https://treenetwillys.com/gallery",
+          "date": "2019-06",
+          "platform": "Builder website"
+        },
+        {
+          "title": "UniqHotels: O2 Treehouse pinecone, Bonny Doon",
+          "url": "https://www.uniqhotels.com/o2-treehouse-pinecone/",
+          "date": "2019-01-02",
+          "platform": "Travel site"
+        }
+      ],
+      "confirmed": [
+        "A builder lists a net project at this treehouse in 2019",
+        "The treehouse itself exists in Bonny Doon"
+      ],
+      "unknowns": [
+        "Whether a net is still installed",
+        "Net size and height",
+        "Current bookability"
+      ],
+      "nextSteps": [
+        "Message the O2 Treehouse host on Airbnb and ask whether the net lounge still exists"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": true,
+      "scores": {
+        "height": null,
+        "views": 4,
+        "viewDistance": 2,
+        "configuration": null,
+        "environment": 8,
+        "access": 6
+      },
+      "confidence": "low",
+      "distanceMi": 24.1,
+      "score": {
+        "weighted": 4.14,
+        "coverage": 0.7,
+        "note": "Weighted over criteria with evidence only; unknowns are excluded, not zeroed or guessed."
+      }
+    },
+    {
+      "id": "TN-004",
+      "name": "Santa Cruz 'TreeHouse Nets' - 2-level net on a 5-story treehouse (TreeNet Willy's)",
+      "region": "Santa Cruz coastal hills (private property)",
+      "category": 2,
+      "location": {
+        "type": "city",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Private residence. Not triangulated to protect the owners' privacy.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Three-story / 5-story treehouse per builder posts; net height not stated.",
+      "viewType": "unknown",
+      "viewDescription": "An AI search summary claims 'ocean views', not confirmed by a primary source.",
+      "configuration": "Two-level net system with multiple entrances and a netted walkway bridge added to a 5-story treehouse.",
+      "environment": "Wooded hills, Santa Cruz.",
+      "access": "Private property. No booking or visitor access found.",
+      "accessType": "private - no access",
+      "sources": [
+        {
+          "title": "TreeNet Willy's gallery: 'Santa Cruz TreeHouse Nets' (Jan 2025)",
+          "url": "https://treenetwillys.com/gallery",
+          "date": "2025-01",
+          "platform": "Builder website"
+        },
+        {
+          "title": "Instagram Kris Durae: 'Step into this insane 2 leveled net system, we added to this 5 story treehouse in Santa Cruz' (via Google)",
+          "url": "https://www.google.com/search?q=%222+leveled+net+system%22+santa+cruz+treehouse",
+          "date": "2025-03-19",
+          "platform": "Instagram (Google index)"
+        },
+        {
+          "title": "YouTube TreeNet Willy's: Santa Cruz Treehouse Collab",
+          "url": "https://www.google.com/search?q=%22TreeNet+Willy's:+Santa+Cruz+Treehouse+Collab%22+youtube",
+          "date": "2025-05-17",
+          "platform": "YouTube (Google index)"
+        }
+      ],
+      "confirmed": [
+        "Physical net exists (builder + installer video)"
+      ],
+      "unknowns": [
+        "Exact location",
+        "Any visitor access"
+      ],
+      "nextSteps": [
+        "None appropriate - private home"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": true,
+      "scores": null,
+      "confidence": "medium",
+      "distanceMi": null,
+      "distanceNote": "City-level only: Santa Cruz ~25 mi",
+      "score": null
+    },
+    {
+      "id": "TN-005",
+      "name": "Santa Cruz 'Monster TreeNet' - massive hillside backyard net (TreeNet Willy's)",
+      "region": "Santa Cruz hills (private property)",
+      "category": 2,
+      "location": {
+        "type": "city",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Private residence. Not triangulated.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Not stated.",
+      "viewType": "unknown",
+      "viewDescription": "Described as blending into a hillside; no view description.",
+      "configuration": "'Massive hillside TreeNet'; Instagram caption mentions 1,500 sq ft of tree net (may refer to this or another build).",
+      "environment": "Hillside forest, Santa Cruz.",
+      "access": "Private backyard. No visitor access.",
+      "accessType": "private - no access",
+      "sources": [
+        {
+          "title": "TreeNet Willy's gallery: 'Santa Cruz Monster TreeNet' (Jan 2025)",
+          "url": "https://treenetwillys.com/gallery",
+          "date": "2025-01",
+          "platform": "Builder website"
+        },
+        {
+          "title": "Instagram @treenetwillys: 'After weeks of hard work, this massive hillside TreeNet in Santa Cruz...' (via Google)",
+          "url": "https://www.google.com/search?q=treenetwillys+massive+hillside+TreeNet+Santa+Cruz+instagram",
+          "date": "2025-02-14",
+          "platform": "Instagram (Google index)"
+        }
+      ],
+      "confirmed": [
+        "Physical net exists"
+      ],
+      "unknowns": [
+        "Location",
+        "Height",
+        "Access"
+      ],
+      "nextSteps": [
+        "None appropriate - private home"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [
+        "TN-004"
+      ],
+      "inRadius": true,
+      "scores": null,
+      "confidence": "medium",
+      "distanceMi": null,
+      "distanceNote": "City-level only: Santa Cruz ~25 mi",
+      "score": null
+    },
+    {
+      "id": "TN-006",
+      "name": "Atherton backyard 3-level TreeNet (TreeNet Willy's)",
+      "region": "Atherton, Peninsula (private)",
+      "category": 2,
+      "location": {
+        "type": "city",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Private residence (builder says celebrity client). Not triangulated.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Three levels; height not stated.",
+      "viewType": "unknown",
+      "viewDescription": "Backyard; no view described.",
+      "configuration": "Three-level backyard net.",
+      "environment": "Suburban estate trees.",
+      "access": "Private. No access.",
+      "accessType": "private - no access",
+      "sources": [
+        {
+          "title": "TreeNet Willy's gallery: 'Atherton BackYard TreeNet' (Apr 2025)",
+          "url": "https://treenetwillys.com/gallery",
+          "date": "2025-04",
+          "platform": "Builder website"
+        }
+      ],
+      "confirmed": [
+        "Builder lists it"
+      ],
+      "unknowns": [
+        "Everything about access"
+      ],
+      "nextSteps": [
+        "None appropriate"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": true,
+      "scores": null,
+      "confidence": "medium",
+      "distanceMi": null,
+      "distanceNote": "City-level only: Atherton ~19 mi",
+      "score": null
+    },
+    {
+      "id": "TN-007",
+      "name": "Menlo Park tree net installation (Tree Weaves)",
+      "region": "Menlo Park, Peninsula (private)",
+      "category": 2,
+      "location": {
+        "type": "city",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Private client install. Not triangulated.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Not stated.",
+      "viewType": "unknown",
+      "viewDescription": "Not described.",
+      "configuration": "Not described.",
+      "environment": "Suburban.",
+      "access": "Private.",
+      "accessType": "private - no access",
+      "sources": [
+        {
+          "title": "Tree Weaves: 'We've done 3 installations in San Diego and 1 in Menlo Park' (2021)",
+          "url": "https://www.google.com/search?q=treeweaves+%22Menlo+Park%22+tree+nets",
+          "date": "2021-07-12",
+          "platform": "Builder website (Google index)"
+        }
+      ],
+      "confirmed": [
+        "Builder states one Menlo Park install"
+      ],
+      "unknowns": [
+        "Whether it still exists",
+        "Location"
+      ],
+      "nextSteps": [
+        "None appropriate"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": true,
+      "scores": null,
+      "confidence": "low",
+      "distanceMi": null,
+      "distanceNote": "City-level only: Menlo Park ~18 mi",
+      "score": null
+    },
+    {
+      "id": "TN-008",
+      "name": "'The Redwoods Ascent' - 9-story treenet, 80 ft (Treenet Collective)",
+      "region": "'Just outside San Francisco', private redwood forest",
+      "category": 3,
+      "location": {
+        "type": "unlocated",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Builder says only 'just outside San Francisco, tucked deep within a private redwood forest'. Could be Marin, Peninsula or Santa Cruz Mountains; not enough evidence to triangulate.",
+        "confidence": "n/a"
+      },
+      "heightFt": 80,
+      "heightNote": "80 ft above forest floor per builder (top level); 'Ready Room' at ~60 ft.",
+      "viewType": "forest canopy",
+      "viewDescription": "'View through glowing ropes and whispering treetops' - canopy, no distant view claimed.",
+      "configuration": "Nine stories, six named rooms (Green Room, Layer Room, Birmingham Palace, Ready Room, McDonald's Steps, Chocolate Slide); anchor trees over 120 ft.",
+      "environment": "Private redwood forest.",
+      "access": "Private. No public access stated.",
+      "accessType": "private - no access",
+      "sources": [
+        {
+          "title": "Treenet Collective: The Redwoods Ascent",
+          "url": "https://www.treenetcollective.com/our-work/the-redwoods-ascent",
+          "date": "undated",
+          "platform": "Builder website"
+        }
+      ],
+      "confirmed": [
+        "Builder documents the structure, height and layout"
+      ],
+      "unknowns": [
+        "Location / county",
+        "Access"
+      ],
+      "nextSteps": [
+        "Ask Treenet Collective whether it is ever open for events"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": null,
+      "scores": null,
+      "confidence": "medium",
+      "distanceMi": null,
+      "score": null
+    },
+    {
+      "id": "TN-009",
+      "name": "Mount Tamalpais secret sky hammocks (NetsbySean and others)",
+      "region": "Mt. Tamalpais, Marin County (SUPPLEMENTAL - outside radius)",
+      "category": 2,
+      "location": {
+        "type": "triangulated",
+        "lat": 37.905,
+        "lon": -122.59,
+        "radiusKm": 4,
+        "reasoning": "SF Standard places ~17 nets in Mt. Tam redwood / Douglas-fir woods with views of fog through the Golden Gate and sunrise over the Bay, which implies south- and east-facing slopes; r/Treenets thread is titled 'The tree net at Mount Tamalpais State Park'. Centre is the south flank of Mt. Tam State Park above Mill Valley; makers swear visitors to secrecy, so no tighter fix is possible.",
+        "confidence": "low"
+      },
+      "heightFt": 80,
+      "heightNote": "'Up to 80 feet above the forest floor'; one video shows a net 60 ft up (SF Standard). Varies by net.",
+      "viewType": "panoramic (some nets)",
+      "viewDescription": "Fog funnelling through the Golden Gate into the Bay and sunrise over the Bay Area, seen from the nets (SF Standard).",
+      "configuration": "About 17 nets found since 2012, some destroyed. Individual sizes vary.",
+      "environment": "Redwood and Douglas-fir forest on Mt. Tam.",
+      "access": "Unpermitted; locations secret. A ranger was unaware of them. Nets get cut down. Climbing to them is hazardous.",
+      "accessType": "unpermitted",
+      "sources": [
+        {
+          "title": "SF Standard: Secret sky hammocks on Mount Tamalpais offer dazzling views",
+          "url": "https://sfstandard.com/2023/08/26/secret-bay/",
+          "date": "2023-08-26",
+          "platform": "News"
+        },
+        {
+          "title": "r/Treenets: 'The tree net at Mount Tamalpais State Park' (via Google)",
+          "url": "https://www.google.com/search?q=site:reddit.com+%22tree+net+at+Mount+Tamalpais%22",
+          "date": "~2022",
+          "platform": "Reddit (Google index)"
+        },
+        {
+          "title": "TikTok discover: Tree Nets Mt Tam",
+          "url": "https://www.tiktok.com/discover/tree-nets-mt-tam",
+          "date": "2025-2026",
+          "platform": "TikTok (not readable)"
+        }
+      ],
+      "confirmed": [
+        "Journalist-verified nets exist on Mt. Tam with reported heights to 80 ft and Golden Gate views"
+      ],
+      "unknowns": [
+        "Which nets survive today",
+        "Exact positions"
+      ],
+      "nextSteps": [
+        "Contact NetsbySean for a guided visit or event"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": false,
+      "scores": {
+        "height": 9,
+        "views": 9,
+        "viewDistance": 9,
+        "configuration": 5,
+        "environment": 9,
+        "access": 2
+      },
+      "confidence": "low-medium",
+      "distanceMi": 55.0,
+      "score": {
+        "weighted": 8.25,
+        "coverage": 1.0,
+        "note": "Weighted over criteria with evidence only; unknowns are excluded, not zeroed or guessed."
+      }
+    },
+    {
+      "id": "TN-010",
+      "name": "'Sleep Up High in a Redwood Tree-net' (Hipcamp)",
+      "region": "San Geronimo Valley, Marin County (SUPPLEMENTAL - outside radius)",
+      "category": 1,
+      "location": {
+        "type": "triangulated",
+        "lat": 38.0125,
+        "lon": -122.663,
+        "radiusKm": 3,
+        "reasoning": "Hipcamp lists the site in San Geronimo, CA and hides the exact address until booking. Centre is San Geronimo village; radius covers the valley.",
+        "confidence": "medium"
+      },
+      "heightFt": 20,
+      "heightNote": "'20 feet up in the air' per host listing.",
+      "viewType": "forest canopy",
+      "viewDescription": "Looking up into a 'towering fairy ring of redwoods' and the canopy (guest review). No outward landscape view described.",
+      "configuration": "One net holding up to 5 people (max 4 adults recommended). No roof, no floor.",
+      "environment": "Redwood fairy ring, San Geronimo Valley.",
+      "access": "Bookable overnight on Hipcamp; parking next to the site; bring sleeping bag; pets allowed.",
+      "accessType": "bookable (paid)",
+      "sources": [
+        {
+          "title": "Hipcamp listing",
+          "url": "https://www.hipcamp.com/en-US/land/california-sleep-up-high-in-a-redwood-tree-net-2ejhzvlq",
+          "date": "2026",
+          "platform": "Hipcamp"
+        }
+      ],
+      "confirmed": [
+        "Live booking listing with host description and guest review",
+        "Height stated by host"
+      ],
+      "unknowns": [
+        "Price",
+        "Exact address (given on booking)"
+      ],
+      "nextSteps": [
+        "Book or message the host"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": false,
+      "scores": {
+        "height": 5,
+        "views": 4,
+        "viewDistance": 2,
+        "configuration": 5,
+        "environment": 8,
+        "access": 10
+      },
+      "confidence": "medium-high",
+      "distanceMi": 63.1,
+      "score": {
+        "weighted": 4.6,
+        "coverage": 1.0,
+        "note": "Weighted over criteria with evidence only; unknowns are excluded, not zeroed or guessed."
+      }
+    },
+    {
+      "id": "TN-011",
+      "name": "Lands End tree net (Golden Gate view)",
+      "region": "Lands End, San Francisco (outside radius)",
+      "category": 3,
+      "location": {
+        "type": "triangulated",
+        "lat": 37.7845,
+        "lon": -122.506,
+        "radiusKm": 1,
+        "reasoning": "TikTok caption '📍lands end, san francisco' and title 'A View of the Golden Gate Bridge' place it in the cypress/pine bluffs of Lands End; a Google 'Hidden Treehouse SF Lands End' topic also exists. Centre is the Lands End Trail midpoint.",
+        "confidence": "low"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown.",
+      "viewType": "panoramic (claimed)",
+      "viewDescription": "Caption claims a Golden Gate Bridge view.",
+      "configuration": "Unknown.",
+      "environment": "Coastal cypress bluffs.",
+      "access": "Golden Gate National Recreation Area; unpermitted structure.",
+      "accessType": "unpermitted",
+      "sources": [
+        {
+          "title": "TikTok @415.urbex 'Lands End Tree Net: A View of the Golden Gate Bridge' (via Google)",
+          "url": "https://www.google.com/search?q=415.urbex+%22Lands+End+Tree+Net%22",
+          "date": "2026-03-25",
+          "platform": "TikTok (Google index)"
+        }
+      ],
+      "confirmed": [
+        "One social post with location tag"
+      ],
+      "unknowns": [
+        "Height",
+        "Still standing",
+        "Exact spot"
+      ],
+      "nextSteps": [
+        "Watch the TikTok on a phone for landmarks"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": false,
+      "scores": null,
+      "confidence": "low",
+      "distanceMi": 45.9,
+      "score": null
+    },
+    {
+      "id": "TN-012",
+      "name": "West Marin ridge nets: Stinson Beach / McKennan Gulch",
+      "region": "Bolinas Ridge above Stinson Beach, Marin (SUPPLEMENTAL)",
+      "category": 3,
+      "location": {
+        "type": "triangulated",
+        "lat": 37.925,
+        "lon": -122.655,
+        "radiusKm": 3,
+        "reasoning": "Two TikTok topics ('Stinson Beach Treenet Adventures' by @bayurbex; 'Mckennan Gulch Trail in Bolinas' in tree-net search results). McKennan Gulch Trail climbs from Hwy 1 north of Stinson to Bolinas Ridge; both point to the same slope, so they are merged as one candidate area.",
+        "confidence": "low"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown.",
+      "viewType": "unknown (ocean likely possible)",
+      "viewDescription": "Slope faces Bolinas Lagoon and the Pacific, but no source confirms a view from a net.",
+      "configuration": "Unknown.",
+      "environment": "Redwood / Douglas-fir ridge above the coast.",
+      "access": "Public parkland (Mt. Tam SP / GGNRA); unpermitted.",
+      "accessType": "unpermitted",
+      "sources": [
+        {
+          "title": "TikTok @bayurbex 'Stinson Beach Treenet Adventures' (via Google)",
+          "url": "https://www.google.com/search?q=bayurbex+Stinson+Beach+Treenet",
+          "date": "~2026-04",
+          "platform": "TikTok (Google index)"
+        },
+        {
+          "title": "TikTok 'Mckennan Gulch Trail in Bolinas' (tree-net search result)",
+          "url": "https://www.google.com/search?q=Mckennan+gulch+trail+tree+net",
+          "date": "unknown",
+          "platform": "TikTok (Google index)"
+        }
+      ],
+      "confirmed": [
+        "Two separate social mentions"
+      ],
+      "unknowns": [
+        "Whether both refer to one net",
+        "Height",
+        "View"
+      ],
+      "nextSteps": [
+        "Watch both videos for terrain"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [
+        "TN-009"
+      ],
+      "inRadius": false,
+      "scores": null,
+      "confidence": "low",
+      "distanceMi": 58.5,
+      "score": null
+    },
+    {
+      "id": "TN-013",
+      "name": "Claremont Canyon / Panoramic Way nets (East Bay)",
+      "region": "Berkeley-Oakland hills (outside radius)",
+      "category": 3,
+      "location": {
+        "type": "triangulated",
+        "lat": 37.865,
+        "lon": -122.235,
+        "radiusKm": 1.5,
+        "reasoning": "Only source is a Google AI summary naming Stonewall Rd / Panoramic Trail. Weakest lead in the database.",
+        "confidence": "very low"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown.",
+      "viewType": "unknown (claimed west-facing bay view)",
+      "viewDescription": "Unverified claim of sunset view across SF Bay.",
+      "configuration": "Unknown.",
+      "environment": "Eucalyptus / oak hills.",
+      "access": "Unknown.",
+      "accessType": "unknown",
+      "sources": [
+        {
+          "title": "Google AI Overview for 'Bay Area Secret Tree Nets' (no primary source shown)",
+          "url": "https://www.google.com/search?q=%22Bay+Area+Secret+Tree+Nets%22",
+          "date": "2026-12",
+          "platform": "Search summary"
+        }
+      ],
+      "confirmed": [],
+      "unknowns": [
+        "Existence"
+      ],
+      "nextSteps": [
+        "Find a primary post before visiting"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": false,
+      "scores": null,
+      "confidence": "very low",
+      "distanceMi": 41.2,
+      "score": null
+    },
+    {
+      "id": "TN-014",
+      "name": "Unlocated Bay Area sunset tree net (TikTok user192938384842, 'Stella Montia Cargo Bay')",
+      "region": "Unknown, Bay Area",
+      "category": 3,
+      "location": {
+        "type": "unlocated",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Captions tag #sf #bayarea #sunset only. Could be TN-009 or TN-011.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown.",
+      "viewType": "panoramic (claimed)",
+      "viewDescription": "'Best Tree Net to Watch Bay Area Sunsets'.",
+      "configuration": "Unknown.",
+      "environment": "Unknown.",
+      "access": "Unknown.",
+      "accessType": "unknown",
+      "sources": [
+        {
+          "title": "TikTok 'Discover the Unique Tree Net Experience in the Bay Area' (Nov 6 2025) and 'Best Tree Net to Watch Bay Area Sunsets' (May 23 2026)",
+          "url": "https://www.google.com/search?q=%22Discover+the+Unique+Tree+Net+Experience+in+the+Bay+Area%22+tiktok",
+          "date": "2025-11-06",
+          "platform": "TikTok (Google index, 294K views)"
+        }
+      ],
+      "confirmed": [
+        "Videos exist"
+      ],
+      "unknowns": [
+        "Location"
+      ],
+      "nextSteps": [
+        "Watch the videos on a phone and compare skyline"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [
+        "TN-009",
+        "TN-011"
+      ],
+      "inRadius": null,
+      "scores": null,
+      "confidence": "low",
+      "distanceMi": null,
+      "score": null
+    },
+    {
+      "id": "TN-015",
+      "name": "Santa Cruz shoreline tree 'chill spot under the nets'",
+      "region": "Santa Cruz shoreline (unlocated)",
+      "category": 3,
+      "location": {
+        "type": "unlocated",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Caption only says 'by the shore' in Santa Cruz.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown; may be a low net.",
+      "viewType": "unknown (ocean claimed nearby)",
+      "viewDescription": "'peaceful chill spot by the shore'.",
+      "configuration": "Unknown.",
+      "environment": "Coastal.",
+      "access": "Unknown.",
+      "accessType": "unknown",
+      "sources": [
+        {
+          "title": "TikTok @qyrewya 'Favorite Tree in Santa Cruz - Chill Spot Under the Nets' (via Google)",
+          "url": "https://www.google.com/search?q=%22Chill+Spot+Under+the+Nets%22+santa+cruz",
+          "date": "~2026-11",
+          "platform": "TikTok (Google index)"
+        }
+      ],
+      "confirmed": [
+        "One post"
+      ],
+      "unknowns": [
+        "Whether it is elevated",
+        "Location"
+      ],
+      "nextSteps": [
+        "Watch video"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": null,
+      "scores": null,
+      "confidence": "very low",
+      "distanceMi": null,
+      "score": null
+    },
+    {
+      "id": "TN-016",
+      "name": "Original UCSC tree nets (taken down)",
+      "region": "UCSC campus forest",
+      "category": 4,
+      "location": {
+        "type": "unlocated",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Removed; no record of positions.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown.",
+      "viewType": "unknown",
+      "viewDescription": "n/a",
+      "configuration": "n/a",
+      "environment": "Redwood forest.",
+      "access": "Removed.",
+      "accessType": "removed",
+      "sources": [
+        {
+          "title": "r/UCSC 'Tree net location?': 'frequent visitor of the old ones before they got taken down' (via Google)",
+          "url": "https://www.google.com/search?q=site:reddit.com+r/UCSC+%22Tree+net+location%22",
+          "date": "~2026-04",
+          "platform": "Reddit (Google index)"
+        },
+        {
+          "title": "UCSC Treenets: 'Public treenets around Santa Cruz are rapidly cut down once their location becomes...' ",
+          "url": "https://www.ucsctree.net/contact",
+          "date": "2026",
+          "platform": "Website"
+        }
+      ],
+      "confirmed": [
+        "Earlier nets existed and were removed"
+      ],
+      "unknowns": [
+        "Dates"
+      ],
+      "nextSteps": [
+        "-"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [
+        "TN-001"
+      ],
+      "inRadius": null,
+      "scores": null,
+      "confidence": "medium",
+      "distanceMi": null,
+      "score": null
+    },
+    {
+      "id": "TN-017",
+      "name": "'Secret Tree Net in a California Redwood' (Sketchy Andy Lewis video)",
+      "region": "California redwoods, location not stated",
+      "category": 4,
+      "location": {
+        "type": "unlocated",
+        "lat": null,
+        "lon": null,
+        "radiusKm": null,
+        "reasoning": "Video ~11 years old; location not in indexed text.",
+        "confidence": "n/a"
+      },
+      "heightFt": null,
+      "heightNote": "Unknown.",
+      "viewType": "unknown",
+      "viewDescription": "n/a",
+      "configuration": "Unknown.",
+      "environment": "Redwood.",
+      "access": "Unknown; likely gone.",
+      "accessType": "unknown",
+      "sources": [
+        {
+          "title": "YouTube: Climbing to the Secret Tree Net in a California Redwood",
+          "url": "https://www.youtube.com/watch?v=60XGrnD-uI4",
+          "date": "~2015",
+          "platform": "YouTube"
+        }
+      ],
+      "confirmed": [
+        "Video exists"
+      ],
+      "unknowns": [
+        "Location",
+        "Current existence"
+      ],
+      "nextSteps": [
+        "Watch for location clues"
+      ],
+      "duplicateOf": null,
+      "possibleOverlap": [],
+      "inRadius": null,
+      "scores": null,
+      "confidence": "low",
+      "distanceMi": null,
+      "score": null
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Breathing Trees Camp 'Tree Tent', Boulder Creek",
+      "why": "Suspended tent-treehouse 25 ft up, not a net (no net mentioned on site).",
+      "url": "https://breathingtreescamp.com/pages/the-tree-tent"
+    },
+    {
+      "name": "UCSC 'Tree Nine' climbing tree",
+      "why": "Climbable Douglas-fir; no net; lower branches removed 2010.",
+      "url": "https://localwiki.org/santacruz/UCSC_Tree_Nine"
+    },
+    {
+      "name": "Mount Hermon Adventures canopy tour, Felton",
+      "why": "Zip lines and suspension bridges; no usable net platform found.",
+      "url": "https://www.santacruz.org/listings/mount-hermon-adventures"
+    },
+    {
+      "name": "Redwood glamping getaway, Watsonville (Glamping Hub)",
+      "why": "Lists a 'hammock bungalow', no net.",
+      "url": "https://glampinghub.com/unitedstatesofamerica/pacificwest/california/watsonville/private-glamping-getaway-redwoods-santa-cruz-california/"
+    },
+    {
+      "name": "Nov 2025 80-ft fall from redwood near UCSC (Empire Grade)",
+      "why": "News report mentions climbing only, no net. Not evidence of a net.",
+      "url": "https://lookout.co/person-hospitalized-after-falling-80-feet-from-tree-near-uc-santa-cruz/story"
+    },
+    {
+      "name": "Albany Bulb 'secret hideout in the trees' (Instagram)",
+      "why": "Structure type unclear and outside radius; not counted.",
+      "url": "https://www.google.com/search?q=Albany+Bulb+secret+hideout+in+the+trees+instagram"
+    }
+  ],
+  "rankings": {
+    "overall": [
+      "TN-009",
+      "TN-010"
+    ],
+    "views": [
+      "TN-009",
+      "TN-010"
+    ],
+    "height": [
+      "TN-009",
+      "TN-010"
+    ]
+  }
+}
