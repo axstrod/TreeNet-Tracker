@@ -1,0 +1,63 @@
+name: Build StarLight IPA
+
+on:
+  push:
+    paths:
+      - "starlight/ios/**"
+      - ".github/workflows/build-starlight-ipa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: starlight/ios
+        run: xcodegen generate
+
+      - name: Build (unsigned, device)
+        working-directory: starlight/ios
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project StarLight.xcodeproj \
+            -scheme StarLight \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build 2>&1 | grep -E "error:|warning: .*AppIntents|BUILD (SUCCEEDED|FAILED)|\*\*" || true
+          test -d build/Build/Products/Release-iphoneos/StarLight.app
+
+      - name: Package IPA
+        working-directory: starlight/ios
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/StarLight.app Payload/
+          zip -qry StarLight.ipa Payload
+          ls -la StarLight.ipa
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarLight-ipa
+          path: starlight/ios/StarLight.ipa
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="starlight-build-${{ github.run_number }}"
+          gh release create "$TAG" starlight/ios/StarLight.ipa \
+            --target "${{ github.sha }}" \
+            --title "StarLight build ${{ github.run_number }}" \
+            --notes "Unsigned StarLight IPA for Sideloadly. Built from ${{ github.ref_name }} @ ${{ github.sha }}."
