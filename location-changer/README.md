@@ -7,9 +7,10 @@ app developers, through [pymobiledevice3](https://github.com/doronz88/pymobilede
 ## Set up
 
 1. Install **Apple Devices** from the Microsoft Store, or iTunes. If Sideloadly already works on the PC, skip this.
-2. Download `LocationChanger.exe` from the
-   [releases page](https://github.com/axstrod/treenet-tracker/releases) and open it. It isn't signed, so Windows may
-   say "Windows protected your PC". Choose **More info > Run anyway**.
+2. Download `LocationChanger-Windows.zip` from the
+   [releases page](https://github.com/axstrod/treenet-tracker/releases), right-click it and choose **Extract All**. Open
+   `LocationChanger.exe` in the extracted folder. It isn't signed, so Windows may say "Windows protected your PC".
+   Choose **More info > Run anyway**.
 3. Plug in the iPhone, unlock it and tap **Trust**.
 4. Turn on **Settings > Privacy & Security > Developer Mode**. The app makes that switch appear and tells you when it
    needs it. The phone restarts once.
