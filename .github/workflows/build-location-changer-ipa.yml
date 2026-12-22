@@ -33,18 +33,33 @@ jobs:
         working-directory: location-changer-ios/core
 
   app:
-    # Intel, because jobs for the Apple chip runners get cancelled when GitHub runs short of them.
-    runs-on: macos-26-intel
-    timeout-minutes: 30
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
     strategy:
+      fail-fast: false
       matrix:
         include:
-          - target: aarch64-apple-ios
+          # GitHub often runs short of Macs with Apple chips and cancels the job. Intel Macs start sooner, but their
+          # simulator can take half an hour, so screenshots are tried on both and don't hold up the .ipa.
+          - name: iphone
+            runner: macos-26-intel
+            target: aarch64-apple-ios
             sdk: iphoneos
             arch: arm64
-          - target: x86_64-apple-ios
+          - name: screens-intel
+            runner: macos-26-intel
+            target: x86_64-apple-ios
             sdk: iphonesimulator
             arch: x86_64
+          - name: screens-arm
+            runner: macos-26
+            target: aarch64-apple-ios-sim
+            sdk: iphonesimulator
+            arch: arm64
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: location-changer-ios-build-${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -70,55 +85,42 @@ jobs:
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 
-      - name: Package the .ipa
+      - name: Publish the .ipa
         if: matrix.sdk == 'iphoneos'
         run: |
-          mkdir -p Payload out
+          mkdir Payload
           cp -R build/Release-iphoneos/LocationChanger.app Payload/
           plutil -p Payload/LocationChanger.app/Info.plist
-          zip -qry out/LocationChanger.ipa Payload
+          zip -qry LocationChanger.ipa Payload
+          gh release create $TAG LocationChanger.ipa \
+            --target "${{ github.sha }}" \
+            --title "Location Changer for iPhone build ${{ github.run_number }}" \
+            --notes "Unsigned iPhone app for Sideloadly. See location-changer-ios/README.md. Built from ${{ github.sha }}."
 
       - name: Take screenshots
         if: matrix.sdk == 'iphonesimulator'
         run: |
+          set -x
           mkdir -p out
           app=build/Debug-iphonesimulator/LocationChanger.app
           codesign --force --sign - $app
           phone=$(xcrun simctl list devices available | grep -m1 -E 'iPhone 1[67] Pro \(' | grep -oE '[0-9A-F-]{36}')
-          xcrun simctl boot $phone
           xcrun simctl bootstatus $phone -b
           xcrun simctl install $phone $app
           xcrun simctl privacy $phone grant location com.axstrod.locationchanger
           for demo in setup on failed; do
             xcrun simctl launch --terminate-running-process $phone com.axstrod.locationchanger -demo $demo
             sleep 20
-            xcrun simctl io $phone screenshot out/$demo.png
+            xcrun simctl io $phone screenshot out/$demo-${{ matrix.arch }}.png
           done
           # Still running at the end, so nothing crashed on the way.
           xcrun simctl spawn $phone launchctl list | grep com.axstrod.locationchanger
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ${{ matrix.sdk }}
-          path: location-changer-ios/out/
-
-  release:
-    needs: [core, app]
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: .
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          merge-multiple: true
-          path: out
-      - name: Publish GitHub release
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
+      - name: Add the screenshots to the release
+        if: always() && matrix.sdk == 'iphonesimulator'
         run: |
-          gh release create "location-changer-ios-build-${{ github.run_number }}" out/* \
-            --target "${{ github.sha }}" \
-            --title "Location Changer for iPhone build ${{ github.run_number }}" \
-            --notes "Unsigned iPhone app for Sideloadly. See location-changer-ios/README.md. Built from ${{ github.sha }}."
+          for try in $(seq 40); do
+            gh release view $TAG > /dev/null 2>&1 && break
+            sleep 30
+          done
+          gh release upload $TAG out/*.png
