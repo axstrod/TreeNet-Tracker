@@ -39,6 +39,7 @@ jobs:
           pyinstaller run_app.py --name LocationChanger --onefile --windowed --noconfirm
           --add-data "location_changer/web;location_changer/web"
           --collect-all pymobiledevice3
+          --collect-all pytun_pmd3
           --collect-submodules pmd_pytcp
           --collect-submodules pmd_net_addr
           --copy-metadata pymobiledevice3
