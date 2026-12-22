@@ -89,14 +89,16 @@ def already_running(url: str) -> bool:
 async def run(listener: socket.socket, folder: Path, show_window: bool) -> None:
     import uvicorn
 
-    from location_changer import device
+    from location_changer import device, pairing
     from location_changer.engine import Engine
     from location_changer.server import Places, Window, create_app
 
     engine = Engine(device.find_phone, device.connect)
     window = Window()
     done = asyncio.Event()
-    app = create_app(engine, Places(folder / "places.json"), window, done.set)
+    app = create_app(
+        engine, Places(folder / "places.json"), window, done.set, lambda udid: pairing.set_up_app(udid, folder)
+    )
     server = uvicorn.Server(uvicorn.Config(app, log_config=None, access_log=False, lifespan="off"))
     serving = asyncio.create_task(server.serve(sockets=[listener]))
     engine.start()

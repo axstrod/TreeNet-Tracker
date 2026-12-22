@@ -3,6 +3,7 @@ import re
 import pytest
 from starlette.testclient import TestClient
 
+from location_changer.device import PhoneInfo, Problem
 from location_changer.engine import Engine
 from location_changer.server import Places, Window, create_app
 
@@ -12,7 +13,12 @@ def setup(tmp_path):
     engine = Engine(None, None)
     window = Window()
     quits = []
-    app = create_app(engine, Places(tmp_path / "places.json"), window, lambda: quits.append(True))
+
+    async def set_up_app(udid):
+        if udid != "good":
+            raise Problem("app_missing", "The iPhone app isn't installed yet.")
+
+    app = create_app(engine, Places(tmp_path / "places.json"), window, lambda: quits.append(True), set_up_app)
     client = TestClient(app, base_url="http://127.0.0.1")
     token = re.search(r'name="token" content="([^"]+)"', client.get("/").text).group(1)
     client.headers["X-Token"] = token
@@ -63,3 +69,12 @@ def test_window_close_and_reload(setup):
     assert window.closed_at is None
     client.post("/api/quit", json={})
     assert quits == [True]
+
+
+def test_setting_up_the_iphone_app(setup):
+    client, engine, *_ = setup
+    assert client.post("/api/set-up-app", json={}).json() == {"error": "Plug in your iPhone first."}
+    engine.phone = PhoneInfo("bad", "iPhone", "26.6")
+    assert client.post("/api/set-up-app", json={}).json() == {"error": "The iPhone app isn't installed yet."}
+    engine.phone = PhoneInfo("good", "iPhone", "26.6")
+    assert client.post("/api/set-up-app", json={}).status_code == 200

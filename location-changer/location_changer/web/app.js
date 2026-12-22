@@ -33,6 +33,7 @@ const HELP = {
 
 let chosen = null;
 let state = null;
+let settingUp = false;
 
 async function call(path, body) {
   const response = await fetch(path, {
@@ -89,6 +90,7 @@ function draw() {
   }
   const connected = phase === "ready" || phase === "active";
   $("go").disabled = !chosen || !connected;
+  $("set-up-app").disabled = !connected || settingUp;
   $("restore").hidden = !target;
   if (applied) livePin.setLatLng(applied).addTo(map);
   else livePin.remove();
@@ -122,6 +124,22 @@ async function act(path, body) {
 $("go").addEventListener("click", () => act("/api/go", { lat: chosen.lat, lon: chosen.lon }));
 $("restore").addEventListener("click", () => act("/api/restore", {}));
 $("retry").addEventListener("click", () => act("/api/retry", {}));
+
+// The iPhone app
+
+$("set-up-app").addEventListener("click", async () => {
+  settingUp = true;
+  draw();
+  $("app-status").textContent = "Setting up. Keep your iPhone unlocked.";
+  try {
+    await call("/api/set-up-app", {});
+    $("app-status").textContent = "Done. Open Location Changer on your iPhone to finish there.";
+  } catch (error) {
+    $("app-status").textContent = error.message;
+  }
+  settingUp = false;
+  draw();
+});
 
 // Search
 

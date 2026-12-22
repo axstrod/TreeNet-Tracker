@@ -2,8 +2,7 @@
 
 A Windows app that sets the simulated GPS location of your own iPhone over USB. Click a spot on the map, press
 **Move my iPhone here**, and apps on the phone see that spot. It uses the location simulation Apple built for
-app developers, through [pymobiledevice3](https://github.com/doronz88/pymobiledevice3). No jailbreak, and nothing
-is installed on the phone.
+app developers, through [pymobiledevice3](https://github.com/doronz88/pymobiledevice3). No jailbreak.
 
 ## Set up
 
@@ -21,12 +20,17 @@ The first connection needs internet, to fetch Apple's developer files.
 
 - The fake location lasts while the cable is in and the app is open. Close the window, or press
   **Go back to my real location**, to undo it. If the phone ever stays stuck, restart it.
-- **iOS 17.4 to 26.5** is the range people report working, including Find My.
-- **iOS 26.6 and later:** people report Find My showing the fake spot for a moment, then the real one.
-- **iOS 27:** reports are mixed. One tester on 27.2 saw no change in any app.
+- **Tested on iOS 26.6**, where Find My stayed on the fake spot too. Others report Find My going back to the real
+  location on 26.6 and later, and mixed results on iOS 27.
 - Apps can tell that a location is simulated. Games, banks and dating apps may block or ban accounts for it.
 
-None of this has been confirmed by the app itself: it knows the phone accepted the spot, not which apps believe it.
+The app knows that the phone accepted the spot, not which other apps believe it.
+
+## Use it without the PC
+
+The [iPhone app](../location-changer-ios/README.md) does the same thing from the phone itself. Sideload it, plug the
+iPhone in, and press **Set up the iPhone app** here once. That pairs the app with the phone and copies its key over.
+The key gives full developer access to that iPhone, so don't share it.
 
 ## Work on it
 

@@ -1,10 +1,12 @@
 """The local web server behind the window. Listens on 127.0.0.1 only."""
 
+import inspect
 import json
+import logging
 import math
 import secrets
 import time
-from collections.abc import Callable
+from collections.abc import Awaitable, Callable
 from pathlib import Path
 from typing import Any
 
@@ -16,7 +18,10 @@ from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
+from location_changer.device import explain
 from location_changer.engine import Engine
+
+logger = logging.getLogger(__name__)
 
 WEB = Path(__file__).parent / "web"
 MAX_PLACES = 100
@@ -70,7 +75,13 @@ class Window:
         return 0.0 if self.closed_at is None else time.monotonic() - self.closed_at
 
 
-def create_app(engine: Engine, places: Places, window: Window, quit_app: Callable[[], None]) -> Starlette:
+def create_app(
+    engine: Engine,
+    places: Places,
+    window: Window,
+    quit_app: Callable[[], None],
+    set_up_app: Callable[[str], Awaitable[None]],
+) -> Starlette:
     # Other websites can send requests to this port but can't read the page, so they never learn the token.
     token = secrets.token_urlsafe(24)
 
@@ -81,7 +92,8 @@ def create_app(engine: Engine, places: Places, window: Window, quit_app: Callabl
             window.seen()
             try:
                 body = await request.json() if request.method == "POST" else None
-                return JSONResponse(handler(body))
+                answer = handler(body)
+                return JSONResponse(await answer if inspect.isawaitable(answer) else answer)
             except ValueError as e:
                 return JSONResponse({"error": str(e)}, 400)
 
@@ -122,6 +134,16 @@ def create_app(engine: Engine, places: Places, window: Window, quit_app: Callabl
         places.save([p for p in places.load() if p.get("name") != body.get("name")])
         return places.load()
 
+    async def set_up(_: Any) -> dict[str, Any]:
+        if engine.phone is None:
+            raise ValueError("Plug in your iPhone first.")
+        try:
+            await set_up_app(engine.phone.udid)
+        except Exception as e:
+            logger.exception("setting up the iPhone app failed")
+            raise ValueError(explain(e).message) from e
+        return {}
+
     def leave(_: Any) -> dict[str, Any]:
         quit_app()
         return {}
@@ -136,6 +158,7 @@ def create_app(engine: Engine, places: Places, window: Window, quit_app: Callabl
             Route("/api/places", guarded(lambda _: places.load())),
             Route("/api/places/add", guarded(add_place), methods=["POST"]),
             Route("/api/places/remove", guarded(remove_place), methods=["POST"]),
+            Route("/api/set-up-app", guarded(set_up), methods=["POST"]),
             Route("/api/quit", guarded(leave), methods=["POST"]),
             Route("/api/bye", bye, methods=["POST"]),
             Mount("/static", StaticFiles(directory=WEB)),
