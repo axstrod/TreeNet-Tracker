@@ -20,8 +20,8 @@ targets:
         SWIFT_INCLUDE_PATHS: $(SRCROOT)/core/include
         OTHER_LDFLAGS: -llocation_core
         LIBRARY_SEARCH_PATHS[sdk=iphoneos*]: $(SRCROOT)/core/target/aarch64-apple-ios/release
-        LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]: $(SRCROOT)/core/target/aarch64-apple-ios-sim/release
-        EXCLUDED_ARCHS[sdk=iphonesimulator*]: x86_64
+        LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]: $(SRCROOT)/core/target/x86_64-apple-ios/release
+        EXCLUDED_ARCHS[sdk=iphonesimulator*]: arm64
     info:
       path: App/Info.plist
       properties:

@@ -33,15 +33,18 @@ jobs:
         working-directory: location-changer-ios/core
 
   app:
-    runs-on: macos-26
+    # Intel, because jobs for the Apple chip runners get cancelled when GitHub runs short of them.
+    runs-on: macos-26-intel
     timeout-minutes: 30
     strategy:
       matrix:
         include:
           - target: aarch64-apple-ios
             sdk: iphoneos
-          - target: aarch64-apple-ios-sim
+            arch: arm64
+          - target: x86_64-apple-ios
             sdk: iphonesimulator
+            arch: x86_64
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -63,7 +66,7 @@ jobs:
           xcodegen generate
           if [ ${{ matrix.sdk }} = iphoneos ]; then configuration=Release; else configuration=Debug; fi
           xcodebuild -project LocationChanger.xcodeproj -target LocationChanger -configuration $configuration \
-            -sdk ${{ matrix.sdk }} -arch arm64 SYMROOT="$PWD/build" -quiet \
+            -sdk ${{ matrix.sdk }} -arch ${{ matrix.arch }} SYMROOT="$PWD/build" -quiet \
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 
