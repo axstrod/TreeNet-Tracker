@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="token" content="{{TOKEN}}">
+<title>Location Changer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<aside>
+  <section id="status" data-phase="searching" role="status">
+    <span class="dot"></span>
+    <div>
+      <strong id="status-title">Looking for your iPhone</strong>
+      <p id="status-detail"></p>
+    </div>
+  </section>
+
+  <section id="help" hidden>
+    <ol id="help-steps"></ol>
+    <button id="retry" class="quiet">Try again</button>
+  </section>
+
+  <form id="search">
+    <label for="query">Find a place</label>
+    <div class="row">
+      <input id="query" type="search" placeholder="Address, city or 37.33, -121.88" autocomplete="off">
+      <button>Search</button>
+    </div>
+    <ul id="results"></ul>
+  </form>
+
+  <section id="chosen">
+    <h2>Chosen spot</h2>
+    <p id="spot">Click anywhere on the map.</p>
+    <div class="row">
+      <button id="go" class="primary" disabled>Move my iPhone here</button>
+      <button id="save" class="quiet" disabled>Save</button>
+    </div>
+    <button id="restore" hidden>Go back to my real location</button>
+  </section>
+
+  <section id="saved" hidden>
+    <h2>Saved places</h2>
+    <ul id="places"></ul>
+  </section>
+
+  <section id="iphone-app">
+    <h2>Use it without this PC</h2>
+    <p id="app-status">Sideload the iPhone app, then set it up here once.</p>
+    <button id="set-up-app" disabled>Set up the iPhone app</button>
+  </section>
+
+  <footer>
+    <p>Keep the cable in and this window open. Your real location comes back when you close it.</p>
+  </footer>
+</aside>
+<main id="map" aria-label="Map"></main>
+<script src="/static/vendor/leaflet.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

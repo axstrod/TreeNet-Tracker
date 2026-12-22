@@ -1,0 +1,5 @@
+LocationChanger.xcodeproj/
+build/
+Payload/
+*.ipa
+App/Info.plist
