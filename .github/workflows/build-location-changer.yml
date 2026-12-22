@@ -42,8 +42,7 @@ jobs:
           --collect-all pytun_pmd3
           --collect-submodules pmd_pytcp
           --collect-submodules pmd_net_addr
-          --copy-metadata pymobiledevice3
-          --copy-metadata pmd-pytcp
+          --recursive-copy-metadata pymobiledevice3
           --exclude-module tkinter
 
       - name: Check the packaged app
@@ -84,7 +83,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "location-changer-build-${{ github.run_number }}"
-          gh release create $tag dist/LocationChanger.exe `
+          gh release create $tag dist/LocationChanger.exe dist/window.png `
             --target "${{ github.sha }}" `
             --title "Location Changer build ${{ github.run_number }}" `
             --notes "Windows app that sets your own iPhone's simulated location over USB. See location-changer/README.md. Built from ${{ github.sha }}."
