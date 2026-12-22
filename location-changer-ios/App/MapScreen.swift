@@ -11,6 +11,7 @@ struct MapScreen: View {
             span: MKCoordinateSpan(latitudeDelta: 0.3, longitudeDelta: 0.3)))
     @State private var chosen: Place?
     @State private var sheet: Sheet?
+    @AppStorage("satellite") private var isSatellite = true
 
     private enum Sheet: String, Identifiable {
         case search, setup
@@ -28,6 +29,7 @@ struct MapScreen: View {
                         .tint(engine.phase == .on ? Color.accent : .gray)
                 }
             }
+            .mapStyle(isSatellite ? .hybrid : .standard)
             .mapControls { MapCompass() }
             .onTapGesture { point in
                 guard let place = reader.convert(point, from: .local) else { return }
@@ -54,6 +56,11 @@ struct MapScreen: View {
                     .frame(height: 46)
             }
             .background(.regularMaterial, in: .rect(cornerRadius: 12))
+            Button { isSatellite.toggle() } label: {
+                Image(systemName: isSatellite ? "map" : "globe.americas.fill").frame(width: 46, height: 46)
+            }
+            .background(.regularMaterial, in: .rect(cornerRadius: 12))
+            .accessibilityLabel(isSatellite ? "Show the plain map" : "Show satellite view")
             Button { sheet = .setup } label: {
                 Image(systemName: "gearshape").frame(width: 46, height: 46)
             }
