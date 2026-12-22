@@ -1,0 +1,121 @@
+name: Build Location Changer for iPhone
+
+on:
+  push:
+    paths:
+      - "location-changer-ios/**"
+      - ".github/workflows/build-location-changer-ipa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: location-changer-ios
+
+env:
+  IPHONEOS_DEPLOYMENT_TARGET: "17.4"
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            location-changer-ios/core/target
+          key: core-linux-${{ hashFiles('location-changer-ios/core/Cargo.lock') }}
+      - run: cargo test --locked
+        working-directory: location-changer-ios/core
+
+  app:
+    runs-on: macos-15
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        include:
+          - target: aarch64-apple-ios
+            sdk: iphoneos
+          - target: aarch64-apple-ios-sim
+            sdk: iphonesimulator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            location-changer-ios/core/target
+          key: core-${{ matrix.target }}-${{ hashFiles('location-changer-ios/core/Cargo.lock') }}
+
+      - name: Build the phone connection
+        working-directory: location-changer-ios/core
+        run: |
+          rustup target add ${{ matrix.target }}
+          cargo build --locked --release --target ${{ matrix.target }}
+
+      - name: Build the app
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          if [ ${{ matrix.sdk }} = iphoneos ]; then configuration=Release; else configuration=Debug; fi
+          xcodebuild -project LocationChanger.xcodeproj -target LocationChanger -configuration $configuration \
+            -sdk ${{ matrix.sdk }} -arch arm64 SYMROOT="$PWD/build" -quiet \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
+
+      - name: Package the .ipa
+        if: matrix.sdk == 'iphoneos'
+        run: |
+          mkdir -p Payload out
+          cp -R build/Release-iphoneos/LocationChanger.app Payload/
+          plutil -p Payload/LocationChanger.app/Info.plist
+          zip -qry out/LocationChanger.ipa Payload
+
+      - name: Take screenshots
+        if: matrix.sdk == 'iphonesimulator'
+        run: |
+          mkdir -p out
+          app=build/Debug-iphonesimulator/LocationChanger.app
+          codesign --force --sign - $app
+          phone=$(xcrun simctl list devices available | grep -m1 -E 'iPhone 1[67] Pro \(' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot $phone
+          xcrun simctl bootstatus $phone -b
+          xcrun simctl install $phone $app
+          xcrun simctl privacy $phone grant location com.axstrod.locationchanger
+          for demo in setup on failed; do
+            xcrun simctl launch --terminate-running-process $phone com.axstrod.locationchanger -demo $demo
+            sleep 20
+            xcrun simctl io $phone screenshot out/$demo.png
+          done
+          # Still running at the end, so nothing crashed on the way.
+          xcrun simctl spawn $phone launchctl list | grep com.axstrod.locationchanger
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.sdk }}
+          path: location-changer-ios/out/
+
+  release:
+    needs: [core, app]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          path: out
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create "location-changer-ios-build-${{ github.run_number }}" out/* \
+            --target "${{ github.sha }}" \
+            --title "Location Changer for iPhone build ${{ github.run_number }}" \
+            --notes "Unsigned iPhone app for Sideloadly. See location-changer-ios/README.md. Built from ${{ github.sha }}."
