@@ -11,7 +11,7 @@ struct LocationChangerApp: App {
             MapScreen()
                 .environmentObject(engine)
                 .environmentObject(places)
-                .tint(Color("Accent"))
+                .tint(Color.accent)
                 .onChange(of: scene) { _, now in
                     // The Windows app may have just copied the pairing file in.
                     if now == .active { engine.checkPairing() }

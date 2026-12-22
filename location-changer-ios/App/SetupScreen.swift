@@ -28,7 +28,7 @@ struct SetupScreen: View {
             List {
                 Section {
                     if engine.isPaired {
-                        Label("Paired", systemImage: "checkmark.circle.fill").foregroundStyle(Color("Accent"))
+                        Label("Paired", systemImage: "checkmark.circle.fill").foregroundStyle(Color.accent)
                     } else {
                         Text("Plug in to your PC, open Location Changer there and choose **Set up the iPhone app**.")
                     }

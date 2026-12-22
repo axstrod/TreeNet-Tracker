@@ -25,7 +25,7 @@ struct MapScreen: View {
                 }
                 if let target = engine.target {
                     Marker("Your iPhone", systemImage: "iphone", coordinate: target.coordinate)
-                        .tint(engine.phase == .on ? Color("Accent") : .gray)
+                        .tint(engine.phase == .on ? Color.accent : .gray)
                 }
             }
             .mapControls { MapCompass() }
@@ -79,7 +79,7 @@ struct MapScreen: View {
                         SaveButton(place: chosen)
                     }
                     Button { engine.move(to: chosen.spot) } label: {
-                        Text("Move my iPhone here").fontWeight(.semibold).frame(maxWidth: .infinity, minHeight: 34)
+                        Text("Move my iPhone here").fontWeight(.semibold).foregroundStyle(Color(uiColor: .systemBackground)).frame(maxWidth: .infinity, minHeight: 34)
                     }
                     .buttonStyle(.borderedProminent)
                 }
@@ -118,7 +118,7 @@ struct MapScreen: View {
             VStack(alignment: .leading, spacing: 2) {
                 Label("Fake location is on", systemImage: "checkmark.circle.fill")
                     .font(.headline)
-                    .foregroundStyle(Color("Accent"))
+                    .foregroundStyle(Color.accent)
                 Text("Leave this app open in the background. Closing it brings your real location back.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)

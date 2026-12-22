@@ -28,6 +28,9 @@ final class KeepAlive: NSObject, CLLocationManagerDelegate {
         if location.authorizationStatus == .notDetermined { location.requestWhenInUseAuthorization() }
         followLocation()
         playSilence()
+        #if DEBUG
+        if Demo.current != nil { return }  // the question would cover the screenshots
+        #endif
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
     }
 
