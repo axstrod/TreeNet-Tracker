@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>identifier</key>
+	<string>THROWAWAY-TEST-IDENTITY</string>
+	<key>private_key</key>
+	<data>
+	Xn5c5aDFWhxps6wF/U7PaFBCdeomZ6ZdRqNeU2EXJ2o=
+	</data>
+	<key>public_key</key>
+	<data>
+	von1Q9DpvLSGQYVFnmktZkMriOQLhVhkB7zh88mJCSo=
+	</data>
+</dict>
+</plist>

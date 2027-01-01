@@ -1,0 +1,4 @@
+module LocationCore {
+    header "location_core.h"
+    export *
+}

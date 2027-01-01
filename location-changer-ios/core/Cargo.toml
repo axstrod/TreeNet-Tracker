@@ -1,0 +1,31 @@
+[package]
+name = "location-core"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+idevice = { version = "=0.1.68", default-features = false, features = [
+  "ring",
+  "cryptexd",
+  "dvt",
+  "location_simulation",
+  "mobile_image_mounter",
+  "remote_pairing",
+  "rsd",
+  "tss",
+  "tunnel_tcp_stack",
+] }
+plist = "1"
+tokio = { version = "1", features = ["net", "rt", "rt-multi-thread", "sync", "time"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "debuginfo"

@@ -1,0 +1,12 @@
+# Clash Mi profile for the Location Changer iPhone app.
+# Lets the phone reach itself at 10.7.0.1. Everything else goes straight out as usual, through no proxy.
+mode: rule
+tun:
+  enable: true
+  loopback-address:
+    - 10.7.0.1
+proxies:
+  - name: Straight out
+    type: direct
+rules:
+  - MATCH,DIRECT
