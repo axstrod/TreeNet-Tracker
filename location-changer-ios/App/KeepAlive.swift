@@ -18,7 +18,7 @@ final class KeepAlive: NSObject, CLLocationManagerDelegate {
         NotificationCenter.default.addObserver(
             forName: AVAudioSession.interruptionNotification, object: nil, queue: .main
         ) { [weak self] _ in
-            MainActor.assumeIsolated { self?.playSilence() }
+            MainActor.assumeIsolated { self?.update() }
         }
     }
 
@@ -26,8 +26,7 @@ final class KeepAlive: NSObject, CLLocationManagerDelegate {
         guard !isOn else { return }
         isOn = true
         if location.authorizationStatus == .notDetermined { location.requestWhenInUseAuthorization() }
-        followLocation()
-        playSilence()
+        update()
         #if DEBUG
         if Demo.current != nil { return }  // the question would cover the screenshots
         #endif
@@ -37,9 +36,7 @@ final class KeepAlive: NSObject, CLLocationManagerDelegate {
     func stop() {
         isOn = false
         location.stopUpdatingLocation()
-        player?.stop()
-        player = nil
-        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+        stopSilence()
     }
 
     func notify(_ title: String, _ body: String) {
@@ -50,15 +47,28 @@ final class KeepAlive: NSObject, CLLocationManagerDelegate {
         UNUserNotificationCenter.current().add(UNNotificationRequest(identifier: "location", content: content, trigger: nil))
     }
 
-    private func followLocation() {
-        guard isOn, [.authorizedAlways, .authorizedWhenInUse].contains(location.authorizationStatus) else { return }
-        location.allowsBackgroundLocationUpdates = true
-        location.startUpdatingLocation()
+    /// Location updates keep the app awake by themselves. Silent sound does it too but uses more battery, so it only
+    /// plays without location access.
+    private func update() {
+        guard isOn else { return }
+        if [.authorizedAlways, .authorizedWhenInUse].contains(location.authorizationStatus) {
+            location.allowsBackgroundLocationUpdates = true
+            location.startUpdatingLocation()
+            stopSilence()
+        } else {
+            playSilence()
+        }
     }
 
-    /// A second way to stay awake, for when location access is refused. It mixes with other apps' sound.
+    private func stopSilence() {
+        guard player != nil else { return }
+        player?.stop()
+        player = nil
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+    }
+
+    /// Mixes with other apps' sound.
     private func playSilence() {
-        guard isOn else { return }
         try? AVAudioSession.sharedInstance().setCategory(.playback, options: .mixWithOthers)
         try? AVAudioSession.sharedInstance().setActive(true)
         if player == nil {
@@ -80,7 +90,7 @@ final class KeepAlive: NSObject, CLLocationManagerDelegate {
     }()
 
     nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
-        MainActor.assumeIsolated { followLocation() }
+        MainActor.assumeIsolated { update() }
     }
 
     nonisolated func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {}

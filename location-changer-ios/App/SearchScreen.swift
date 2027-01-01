@@ -56,7 +56,7 @@ struct SearchScreen: View {
 
     private func search() async {
         if let spot = Spot(typed: query) {
-            onPick(Place(name: "Dropped pin", spot: spot))
+            onPick(Place(name: Place.unnamed, spot: spot))
             dismiss()
             return
         }

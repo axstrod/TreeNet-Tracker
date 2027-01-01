@@ -12,9 +12,16 @@ enum ImageFiles {
         URL.applicationSupportDirectory.appending(path: name, directoryHint: .isDirectory)
     }
 
+    private static var files: [String] {
+        let base = ["BuildManifest.plist", "Image.dmg", "Image.dmg.trustcache"]
+        return usesCryptex ? base + ["Image.dmg.cryptex_info", "Image.dmg.root_hash"] : base
+    }
+
+    static var isSaved: Bool {
+        files.allSatisfy { FileManager.default.fileExists(atPath: folder.appending(path: $0).path) }
+    }
+
     static func download() async throws {
-        var files = ["BuildManifest.plist", "Image.dmg", "Image.dmg.trustcache"]
-        if usesCryptex { files += ["Image.dmg.cryptex_info", "Image.dmg.root_hash"] }
         let source = URL(string: "https://raw.githubusercontent.com/doronz88/DeveloperDiskImage/main/PersonalizedImages/")!
             .appending(path: name)
         let manager = FileManager.default
@@ -30,9 +37,5 @@ enum ImageFiles {
             try? manager.removeItem(at: destination)
             try manager.moveItem(at: temporary, to: destination)
         }
-    }
-
-    static func remove() {
-        try? FileManager.default.removeItem(at: folder)
     }
 }

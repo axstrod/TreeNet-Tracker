@@ -21,11 +21,11 @@ struct MapScreen: View {
     var body: some View {
         MapReader { reader in
             Map(position: $camera) {
-                if let chosen, chosen.spot != engine.target {
+                if let chosen, chosen.spot != engine.target?.spot {
                     Marker(chosen.name, coordinate: chosen.spot.coordinate)
                 }
                 if let target = engine.target {
-                    Marker("Your iPhone", systemImage: "iphone", coordinate: target.coordinate)
+                    Marker("Your iPhone", systemImage: "iphone", coordinate: target.spot.coordinate)
                         .tint(engine.phase == .on ? Color.accent : .gray)
                 }
             }
@@ -33,7 +33,7 @@ struct MapScreen: View {
             .mapControls { MapCompass() }
             .onTapGesture { point in
                 guard let place = reader.convert(point, from: .local) else { return }
-                chosen = Place(name: "Dropped pin", spot: Spot(latitude: place.latitude, longitude: place.longitude))
+                choose(Place(name: Place.unnamed, spot: Spot(latitude: place.latitude, longitude: place.longitude)))
             }
         }
         .safeAreaInset(edge: .top) { topBar }
@@ -45,12 +45,15 @@ struct MapScreen: View {
             }
         }
         .onAppear(perform: begin)
+        .onChange(of: engine.target) { _, target in
+            if let target { go(to: target) }  // also for moves from Siri or the app's icon
+        }
     }
 
     private var topBar: some View {
         HStack(spacing: 10) {
             Button { sheet = .search } label: {
-                Label("Search or saved places", systemImage: "magnifyingglass")
+                Label("Search for a place", systemImage: "magnifyingglass")
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(.horizontal, 14)
                     .frame(height: 46)
@@ -75,7 +78,11 @@ struct MapScreen: View {
     private var panel: some View {
         VStack(alignment: .leading, spacing: 14) {
             status
-            if let chosen, chosen.spot != engine.target || !isBusyOrOn {
+            if engine.phase == .off, !engine.isReady {
+                Checks { sheet = .setup }
+            }
+            if !places.all.isEmpty { favorites }
+            if let chosen, chosen.spot != engine.target?.spot {
                 VStack(alignment: .leading, spacing: 10) {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
@@ -83,10 +90,13 @@ struct MapScreen: View {
                             Text(chosen.spot.text).font(.subheadline).foregroundStyle(.secondary).monospacedDigit()
                         }
                         Spacer()
-                        SaveButton(place: chosen)
+                        if !places.all.contains(where: { $0.spot == chosen.spot }) { SaveButton(place: chosen) }
                     }
-                    Button { engine.move(to: chosen.spot) } label: {
-                        Text("Move my iPhone here").fontWeight(.semibold).foregroundStyle(Color(uiColor: .systemBackground)).frame(maxWidth: .infinity, minHeight: 34)
+                    Button { engine.move(to: chosen) } label: {
+                        Text("Move my iPhone here")
+                            .fontWeight(.semibold)
+                            .foregroundStyle(Color(uiColor: .systemBackground))
+                            .frame(maxWidth: .infinity, minHeight: 34)
                     }
                     .buttonStyle(.borderedProminent)
                 }
@@ -104,59 +114,79 @@ struct MapScreen: View {
         .background(alignment: .bottom) { Color.clear.background(.regularMaterial).ignoresSafeArea().frame(height: 1) }
     }
 
+    /// Saved places. One tap moves the phone.
+    private var favorites: some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: 8) {
+                ForEach(places.all) { place in
+                    let isHere = place.spot == engine.target?.spot
+                    Button { engine.move(to: place) } label: {
+                        Label(place.name, systemImage: isHere ? "checkmark" : "mappin")
+                            .lineLimit(1)
+                            .padding(.horizontal, 14)
+                            .frame(height: 40)
+                            .foregroundStyle(isHere ? Color(uiColor: .systemBackground) : .primary)
+                            .background(isHere ? Color.accent : Color(uiColor: .tertiarySystemFill), in: .capsule)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityHint("Moves your iPhone there")
+                    .contextMenu {
+                        Button("Show on the map", systemImage: "map") { go(to: place) }
+                        Button("Remove", systemImage: "trash", role: .destructive) { places.remove(place) }
+                    }
+                }
+            }
+        }
+        .scrollIndicators(.hidden)
+        .scrollClipDisabled()
+    }
+
     @ViewBuilder private var status: some View {
         switch engine.phase {
         case .off:
-            if !engine.isPaired {
-                VStack(alignment: .leading, spacing: 10) {
-                    Text("Finish setup first").font(.headline)
-                    Text("It takes your PC once. After that you don't need it.").foregroundStyle(.secondary)
-                    Button("See the steps") { sheet = .setup }.buttonStyle(.bordered)
-                }
-            } else if chosen == nil {
-                Text("Tap the map to choose a spot").font(.headline)
-            }
+            line("Real location showing", "location.fill", engine.isReady ? "Ready. Tap a place to move your iPhone." : nil)
         case .working(let what):
             HStack(spacing: 10) {
                 ProgressView()
-                Text(what).font(.headline)
+                Text(what).font(.title3.bold())
             }
         case .on:
-            VStack(alignment: .leading, spacing: 2) {
-                Label("Fake location is on", systemImage: "checkmark.circle.fill")
-                    .font(.headline)
-                    .foregroundStyle(Color.accent)
-                Text("Leave this app open in the background. Closing it brings your real location back.")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-            }
+            line(
+                "Fake location on: \(engine.target?.name ?? "")", "checkmark.circle.fill",
+                "Keep this app in the background. Swiping it away brings your real location back.", Color.accent)
         case .failed(let problem):
-            VStack(alignment: .leading, spacing: 6) {
-                Label(problem.title, systemImage: "exclamationmark.triangle.fill").font(.headline)
-                Text(problem.steps).font(.subheadline).foregroundStyle(.secondary)
-                HStack {
-                    if problem == .vpn {
-                        Link("Open Clash Mi", destination: ClashMi.open)
-                    }
-                    if let target = engine.target {
-                        Button("Try again") { engine.move(to: target) }
-                    }
-                }
-                .buttonStyle(.bordered)
-                .padding(.top, 4)
-            }
+            line(problem.title, "exclamationmark.triangle.fill", problem.detail)
+            Button(problem.fix.label) { fix(problem) }.buttonStyle(.bordered)
         }
     }
 
-    private var isBusyOrOn: Bool {
-        switch engine.phase {
-        case .on, .working: true
-        case .off, .failed: false
+    private func line(_ title: String, _ icon: String, _ detail: String?, _ color: Color = .primary) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Label(title, systemImage: icon).font(.title3.bold()).foregroundStyle(color).lineLimit(2)
+            if let detail { Text(detail).font(.subheadline).foregroundStyle(.secondary) }
+        }
+        .accessibilityElement(children: .combine)
+    }
+
+    private func fix(_ problem: Problem) {
+        switch problem.fix {
+        case .setup: sheet = .setup
+        case .clashMi: ClashMi.turnOn()
+        case .retry: engine.tryNow()
+        }
+    }
+
+    private func choose(_ place: Place) {
+        chosen = place
+        guard place.name == Place.unnamed else { return }
+        Task {
+            guard let name = await Place.lookUpName(of: place.spot), chosen?.id == place.id else { return }
+            chosen?.name = name
         }
     }
 
     private func go(to place: Place) {
-        chosen = place
+        choose(place)
         show(place.spot)
     }
 
@@ -169,10 +199,11 @@ struct MapScreen: View {
         #if DEBUG
         if let demo = Demo.current {
             engine.show(demo)
-            if demo == .setup { sheet = .setup } else { show(Demo.spot) }
+            if demo == .setup { sheet = .setup } else { go(to: Demo.place) }
             return
         }
         #endif
+        if let last = engine.target ?? LastPlace.value { go(to: last) }
         if !engine.isPaired { sheet = .setup }
     }
 }
@@ -185,7 +216,7 @@ private struct SaveButton: View {
 
     var body: some View {
         Button("Save") {
-            name = place.name == "Dropped pin" ? "" : place.name
+            name = place.name == Place.unnamed ? "" : place.name
             isNaming = true
         }
         .buttonStyle(.bordered)

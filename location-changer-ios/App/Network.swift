@@ -44,21 +44,21 @@ enum Loopback {
 }
 
 /// Which networks the phone is on. iOS closes the pairing port while mobile data is the only one.
+enum NetworkKind {
+    case wifi, mobileData, none
+}
+
 final class NetworkWatch {
     private let monitor = NWPathMonitor()
-    private let lock = NSLock()
-    private var onlyMobileData = false
 
-    init() {
-        monitor.pathUpdateHandler = { [weak self] path in
-            guard let self else { return }
+    init(onChange: @escaping @MainActor (NetworkKind) -> Void) {
+        monitor.pathUpdateHandler = { path in
             let names = path.availableInterfaces.map(\.type)
-            self.lock.withLock { self.onlyMobileData = names.contains(.cellular) && !names.contains(.wifi) }
+            let kind: NetworkKind = names.contains(.wifi) ? .wifi : names.contains(.cellular) ? .mobileData : .none
+            Task { @MainActor in onChange(kind) }
         }
         monitor.start(queue: DispatchQueue(label: "network-watch"))
     }
-
-    var isOnlyMobileData: Bool { lock.withLock { onlyMobileData } }
 }
 
 /// Finds the port the phone's pairing service listens on. It is nearly always the first one here, and Bonjour

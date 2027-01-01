@@ -2,8 +2,9 @@ import SwiftUI
 
 @main
 struct LocationChangerApp: App {
-    @StateObject private var engine = Engine()
-    @StateObject private var places = Places()
+    @UIApplicationDelegateAdaptor private var delegate: AppDelegate
+    @StateObject private var engine = Engine.shared
+    @StateObject private var places = Places.shared
     @Environment(\.scenePhase) private var scene
 
     var body: some Scene {
@@ -12,9 +13,15 @@ struct LocationChangerApp: App {
                 .environmentObject(engine)
                 .environmentObject(places)
                 .tint(Color.accent)
-                .onChange(of: scene) { _, now in
-                    // The Windows app may have just copied the pairing file in.
-                    if now == .active { engine.checkPairing() }
+                .onChange(of: scene, initial: true) { _, now in
+                    switch now {
+                    case .active:
+                        engine.opened()
+                        Expiry.scheduleReminder()
+                        Shortcuts.update(places.all)
+                    case .background: engine.closed()
+                    default: break
+                    }
                 }
         }
     }

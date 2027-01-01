@@ -91,6 +91,7 @@ jobs:
           mkdir Payload
           cp -R build/Release-iphoneos/LocationChanger.app Payload/
           plutil -p Payload/LocationChanger.app/Info.plist
+          test -d Payload/LocationChanger.app/Metadata.appintents  # without it, Siri and Shortcuts see nothing
           zip -qry LocationChanger.ipa Payload
           gh release create $TAG LocationChanger.ipa \
             --target "${{ github.sha }}" \
@@ -108,11 +109,23 @@ jobs:
           xcrun simctl bootstatus $phone -b
           xcrun simctl install $phone $app
           xcrun simctl privacy $phone grant location com.axstrod.locationchanger
-          for demo in setup on failed; do
+          for demo in setup checks ready on failed; do
             xcrun simctl launch --terminate-running-process $phone com.axstrod.locationchanger -demo $demo
             sleep 20
             xcrun simctl io $phone screenshot out/$demo-${{ matrix.arch }}.png
           done
+          # A move that is blocked, works, drops and comes back has to go through these steps in this order.
+          xcrun simctl launch --terminate-running-process $phone com.axstrod.locationchanger -demo recover
+          sleep 60
+          cat > expected.txt <<'END'
+          working("Connecting")
+          failed(LocationChanger.Problem.clashOff)
+          on
+          working("Reconnecting")
+          failed(LocationChanger.Problem.noAnswer)
+          on
+          END
+          cat "$(xcrun simctl get_app_container $phone com.axstrod.locationchanger data)/Documents/phases.txt" | diff - expected.txt
           # Still running at the end, so nothing crashed on the way.
           xcrun simctl spawn $phone launchctl list | grep com.axstrod.locationchanger
 
