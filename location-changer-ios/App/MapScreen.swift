@@ -119,7 +119,7 @@ struct MapScreen: View {
         ScrollView(.horizontal) {
             HStack(spacing: 8) {
                 ForEach(places.all) { place in
-                    let isHere = place.spot == engine.target?.spot
+                    let isHere = engine.phase == .on && place.spot == engine.target?.spot
                     Button { engine.move(to: place) } label: {
                         Label(place.name, systemImage: isHere ? "checkmark" : "mappin")
                             .lineLimit(1)

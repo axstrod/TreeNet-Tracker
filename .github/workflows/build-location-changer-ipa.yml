@@ -125,7 +125,8 @@ jobs:
           failed(LocationChanger.Problem.noAnswer)
           on
           END
-          cat "$(xcrun simctl get_app_container $phone com.axstrod.locationchanger data)/Documents/phases.txt" | diff - expected.txt
+          phases="$(xcrun simctl get_app_container $phone com.axstrod.locationchanger data)/Documents/phases.txt"
+          diff <(cat "$phases"; echo) expected.txt
           # Still running at the end, so nothing crashed on the way.
           xcrun simctl spawn $phone launchctl list | grep com.axstrod.locationchanger
 
